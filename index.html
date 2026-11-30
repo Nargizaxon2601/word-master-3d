@@ -334,32 +334,55 @@
           <img
             class="territories-image"
             src="assets/images/amaliy-qism-xaritasi.webp"
-            alt="Amaliy qismning oltita hududli sarguzasht xaritasi"
+            alt="Amaliy qism: 6 ta hududli sarguzasht xaritasi va Sirli xazina"
             draggable="false"
           />
+          <!-- jonli holat: o‘yin rejimi, sarguzasht progressi, kalitlar -->
+          <div class="t-mode t-mode-single" data-t-mode-frame="single" aria-hidden="true"></div>
+          <div class="t-mode t-mode-team" data-t-mode-frame="team" aria-hidden="true"></div>
+          <div class="t-progress" id="tProgress" aria-label="Sarguzasht progressi"></div>
+          <div class="t-keys" aria-label="Yig‘ilgan kalitlar"><span id="tKeysValue">0 / 6</span></div>
+
           <svg
             class="territories-hotspots"
-            viewBox="0 0 1671 941"
+            viewBox="0 0 1672 941"
             preserveAspectRatio="none"
             xmlns="http://www.w3.org/2000/svg"
             aria-label="Xarita boshqaruvlari"
           >
-            <rect class="hit" x="4" y="166" width="158" height="38" rx="18" data-territories-action="home" aria-label="Bosh sahifa" />
-            <rect class="hit" x="4" y="209" width="158" height="38" rx="18" data-territories-action="theory" aria-label="Nazariy qism" />
-            <rect class="hit" x="4" y="251" width="158" height="38" rx="18" data-territories-action="stay" aria-label="Amaliy qism" />
-            <rect class="hit" x="4" y="293" width="158" height="38" rx="18" data-territories-action="methods" aria-label="Metodlar" />
-            <rect class="hit" x="4" y="333" width="158" height="38" rx="18" data-territories-action="word" aria-label="Topshiriqlar" />
-            <rect class="hit" x="4" y="374" width="158" height="38" rx="18" data-territories-action="team" aria-label="Jamoa" />
-            <rect class="hit" x="4" y="415" width="158" height="38" rx="18" data-territories-action="competition" aria-label="Musobaqa" />
-            <rect class="hit" x="4" y="454" width="158" height="38" rx="18" data-territories-action="winners" aria-label="G‘oliblar taxti" />
-            <rect class="hit" x="4" y="494" width="158" height="38" rx="18" data-territories-action="certificate" aria-label="Sertifikat" />
-            <rect class="hit" x="4" y="533" width="158" height="38" rx="18" data-territories-action="help" aria-label="Yordam" />
-            <rect class="hit" x="300" y="438" width="270" height="255" rx="55" data-region="1" aria-label="1-hudud: Hujjatni yaratish va boshqarish" />
-            <rect class="hit" x="700" y="460" width="285" height="245" rx="55" data-region="2" aria-label="2-hudud: Matnni tahrirlash va formatlash" />
-            <rect class="hit" x="1090" y="440" width="270" height="255" rx="55" data-region="3" aria-label="3-hudud: Jadval va obyektlar bilan ishlash" />
-            <rect class="hit" x="1190" y="220" width="260" height="240" rx="55" data-region="4" aria-label="4-hudud: Sahifa dizayni va uslublar" />
-            <rect class="hit" x="800" y="165" width="260" height="245" rx="55" data-region="5" aria-label="5-hudud: Havolalar va avtomatlashtirish" />
-            <rect class="hit" x="475" y="155" width="260" height="245" rx="55" data-region="6" aria-label="6-hudud: Ko‘rib chiqish, himoya va yakuniy tayyorlash" />
+            <rect class="hit" x="12" y="8" width="273" height="58" rx="28" data-territories-action="home" aria-label="WORD MASTER 3D — bosh sahifa" />
+            <rect class="hit" x="10" y="92" width="176" height="43" rx="20" data-territories-action="home" aria-label="Bosh sahifa" />
+            <rect class="hit" x="10" y="140" width="176" height="43" rx="20" data-territories-action="theory" aria-label="Nazariy qism" />
+            <rect class="hit" x="10" y="188" width="176" height="45" rx="20" data-territories-action="stay" aria-label="Amaliy qism" />
+            <rect class="hit" x="10" y="238" width="176" height="42" rx="20" data-territories-action="methods" aria-label="Metodlar" />
+            <rect class="hit" x="10" y="285" width="176" height="45" rx="20" data-territories-action="word" aria-label="Word laboratoriyasi" />
+            <rect class="hit" x="10" y="335" width="176" height="47" rx="20" data-territories-action="team" aria-label="Jamoaviy o‘yinlar" />
+            <rect class="hit" x="10" y="387" width="176" height="41" rx="20" data-territories-action="competition" aria-label="Musobaqa" />
+            <rect class="hit" x="10" y="433" width="176" height="42" rx="20" data-territories-action="winners" aria-label="G‘oliblar taxti" />
+            <rect class="hit" x="10" y="478" width="176" height="42" rx="20" data-territories-action="certificate" aria-label="Sertifikat" />
+            <rect class="hit" x="10" y="523" width="176" height="44" rx="20" data-territories-action="help" aria-label="Yordam" />
+            <rect class="hit" x="340" y="380" width="250" height="300" rx="55" data-region="1" aria-label="1-hudud: Sirli jumboqlar olami" />
+            <rect class="hit" x="730" y="420" width="255" height="235" rx="55" data-region="2" aria-label="2-hudud: Jamoaviy missiyalar" />
+            <rect class="hit" x="1110" y="415" width="250" height="240" rx="55" data-region="3" aria-label="3-hudud: Milliy o‘yinlar maydoni" />
+            <rect class="hit" x="1275" y="195" width="240" height="225" rx="55" data-region="4" aria-label="4-hudud: Bilimlar arenasi" />
+            <rect class="hit" x="890" y="120" width="235" height="230" rx="55" data-region="5" aria-label="5-hudud: Word laboratoriyasi" />
+            <rect class="hit" x="510" y="110" width="250" height="240" rx="55" data-region="6" aria-label="6-hudud: Tafakkur saroyi" />
+            <rect class="hit" x="190" y="45" width="250" height="315" rx="50" data-territories-action="treasure" aria-label="Sirli xazina" />
+            <circle class="hit" cx="660" cy="550" r="36" data-territories-key="1" aria-label="1-kalit" />
+            <circle class="hit" cx="1075" cy="585" r="36" data-territories-key="2" aria-label="2-kalit" />
+            <circle class="hit" cx="1372" cy="515" r="36" data-territories-key="3" aria-label="3-kalit" />
+            <circle class="hit" cx="1235" cy="305" r="36" data-territories-key="4" aria-label="4-kalit" />
+            <circle class="hit" cx="830" cy="240" r="36" data-territories-key="5" aria-label="5-kalit" />
+            <circle class="hit" cx="470" cy="225" r="36" data-territories-key="6" aria-label="6-kalit" />
+            <rect class="hit" x="195" y="745" width="128" height="72" rx="30" data-territories-action="start" aria-label="START — sarguzashtni boshlash" />
+            <rect class="hit" x="10" y="560" width="335" height="180" rx="50" data-territories-action="zuko" aria-label="ZUKO" />
+            <rect class="hit" x="1400" y="510" width="265" height="300" rx="30" data-territories-action="goal" aria-label="Sarguzasht maqsadi" />
+            <circle class="hit" cx="1382" cy="38" r="28" data-territories-action="winners" aria-label="Mukofotlar" />
+            <circle class="hit" cx="1452" cy="38" r="28" data-territories-action="team" aria-label="Jamoa" />
+            <circle class="hit" cx="1520" cy="38" r="28" data-territories-action="sound" aria-label="Ovoz" />
+            <circle class="hit" cx="1588" cy="38" r="28" data-territories-action="settings" aria-label="Sozlamalar" />
+            <rect class="hit" x="375" y="828" width="176" height="82" rx="16" data-territories-mode="single" aria-label="O‘yin rejimi: yakka o‘yinchi" />
+            <rect class="hit" x="562" y="828" width="170" height="82" rx="16" data-territories-mode="team" aria-label="O‘yin rejimi: jamoaviy o‘yin" />
           </svg>
         </div>
       </section>
@@ -830,5 +853,6 @@
     <script src="js/main.js" defer></script>
     <script src="js/region1.js" defer></script>
     <script src="js/stage1.js" defer></script>
+    <script src="js/territories.js" defer></script>
   </body>
 </html>

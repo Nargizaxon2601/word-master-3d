@@ -188,6 +188,7 @@ function openPage(pageName) {
     theoryPage.classList.add("hidden");
     hideRegionPages();
     territoriesPage.classList.remove("hidden");
+    if (typeof renderTerritories === "function") renderTerritories();
     return;
   }
   if (pageName === "theory") {
@@ -298,6 +299,10 @@ if (territoriesHotspots) {
   makeFocusable(territoriesHotspots, "[data-region], [data-territories-action]");
 
   const activateTerritoriesHotspot = (target) => {
+    // yangi xarita mantig‘i (territories.js): hududlar, kalitlar, rejim va boshqalar
+    if (typeof handleTerritoriesTarget === "function" && handleTerritoriesTarget(target)) {
+      return;
+    }
     const region = target.closest("[data-region]");
     if (region) {
       if (region.dataset.region === "1" && typeof openRegion1 === "function") {

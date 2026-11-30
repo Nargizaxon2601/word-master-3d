@@ -43,8 +43,8 @@ button {
 .stage {
   position: relative;
 
-  width: min(100vw, calc(100dvh * 1671 / 941));
-  aspect-ratio: 1671 / 941;
+  width: min(100vw, calc(100dvh * 1672 / 941));
+  aspect-ratio: 1672 / 941;
 
   flex: none;
   overflow: hidden;
@@ -296,8 +296,9 @@ button {
 
 .territories-stage {
   position: relative;
-  width: min(100vw, calc(100dvh * 1671 / 941));
-  aspect-ratio: 1671 / 941;
+  container-type: inline-size;
+  width: min(100vw, calc(100dvh * 1672 / 941));
+  aspect-ratio: 1672 / 941;
   flex: none;
   overflow: hidden;
   background: #071329;
@@ -1964,4 +1965,122 @@ button {
   color: #e3a020;
   letter-spacing: 0.1em;
   text-shadow: 0 2px 6px #e3a02055;
+}
+
+/* =========================================
+   AMALIY QISM XARITASI: jonli holat (1672 × 941)
+========================================= */
+
+.t-mode {
+  position: absolute;
+  z-index: 1;
+  top: 88%;
+  height: 8.7%;
+  border-radius: 1cqw;
+  pointer-events: none;
+  background: rgba(5, 10, 30, 0.55);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.t-mode-single {
+  left: 22.45%;
+  width: 10.5%;
+}
+
+.t-mode-team {
+  left: 33.6%;
+  width: 10.2%;
+}
+
+.t-mode.selected {
+  background: transparent;
+  box-shadow: 0 0 0 0.25cqw #7cff9e, 0 0 1.2cqw #7cff9eaa;
+}
+
+.t-progress {
+  position: absolute;
+  z-index: 1;
+  left: 47%;
+  top: 88.7%;
+  width: 24.5%;
+  height: 7.6%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #14245a, #0b1640);
+  pointer-events: none;
+}
+
+.t-progress-line {
+  position: absolute;
+  left: 8.5%;
+  width: 83%;
+  top: 50%;
+  height: 0.3cqw;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background: #ffffff33;
+}
+
+.t-progress-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7cff9e, #ffd45e);
+  transition: width 0.5s ease;
+}
+
+.t-dot {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.9cqw;
+  height: 2.9cqw;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.4cqw;
+  font-weight: 900;
+}
+
+.t-dot.done {
+  background: radial-gradient(circle at 35% 30%, #a6ffbf, #23a653);
+  color: #06301a;
+  box-shadow: 0 0 0.7cqw #7cff9e;
+}
+
+.t-dot.current {
+  background: radial-gradient(circle at 35% 30%, #fff1b0, #e3a020);
+  color: #3a2400;
+  box-shadow: 0 0 0.9cqw #ffd45e;
+}
+
+.t-dot.locked {
+  background: #2a3a73;
+  color: #c3cdee;
+  border: 0.12cqw solid #8796c8;
+}
+
+.t-dot.locked::after {
+  content: "🔒";
+  position: absolute;
+  bottom: -0.9cqw;
+  font-size: 0.85cqw;
+}
+
+.t-keys {
+  position: absolute;
+  z-index: 1;
+  left: 77.4%;
+  top: 91.2%;
+  width: 7.5%;
+  height: 4.5%;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #14245a, #0b1640);
+  border: 0.08cqw solid #8fb0ff88;
+  color: #fff;
+  font-size: 1.6cqw;
+  font-weight: 800;
+  pointer-events: none;
 }
