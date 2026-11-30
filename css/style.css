@@ -1,0 +1,1112 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #050b18;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ASOSIY EKRAN */
+
+.app {
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: radial-gradient(ellipse at center, #142d50, #050b18 85%);
+}
+
+/* RASMNING HAQIQIY NISBATI: 1671 × 941 */
+
+.stage {
+  position: relative;
+
+  width: min(100vw, calc(100dvh * 1671 / 941));
+  aspect-ratio: 1671 / 941;
+
+  flex: none;
+  overflow: hidden;
+
+  background: #071329;
+  box-shadow: 0 0 60px #0009;
+}
+
+/* ASOSIY RASM */
+
+.world-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* INTERAKTIV QATLAM */
+
+.interaction-layer {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 5;
+  overflow: hidden;
+}
+
+/* BOSILADIGAN HUDUDLAR */
+
+.hit {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 3;
+
+  pointer-events: all;
+  cursor: pointer;
+
+  transition: fill 0.18s ease, stroke 0.18s ease, filter 0.18s ease;
+}
+
+/* HOVER */
+
+.hit:hover,
+.hit:focus-visible {
+  fill: rgba(255, 204, 73, 0.15);
+  stroke: rgba(255, 220, 130, 0.95);
+
+  outline: none;
+  filter: drop-shadow(0 0 7px #ffc13f);
+}
+
+/* BOSILGAN HOLAT */
+
+.hit:active {
+  fill: rgba(255, 204, 73, 0.25);
+}
+
+/* MODAL OYNA */
+
+.modal {
+  position: fixed;
+  inset: 0;
+
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(2, 7, 20, 0.84);
+  backdrop-filter: blur(8px);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.modal-card {
+  position: relative;
+
+  width: min(460px, 94vw);
+  padding: 38px 30px 30px;
+
+  border: 1px solid #ffcf66;
+  border-radius: 22px;
+
+  background: radial-gradient(circle at top, #214c79, transparent 65%),
+    linear-gradient(145deg, #122747, #071329);
+
+  color: white;
+  text-align: center;
+
+  box-shadow: 0 0 35px #f5c66b55, 0 25px 70px #000a;
+
+  animation: modalAppear 0.22s ease;
+}
+
+/* MODAL ANIMATSIYASI */
+
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* YOPISH TUGMASI */
+
+.close-button {
+  position: absolute;
+  top: 11px;
+  right: 13px;
+
+  width: 35px;
+  height: 35px;
+
+  border: 1px solid #ffffff44;
+  border-radius: 50%;
+
+  background: #ffffff12;
+  color: white;
+
+  font-size: 24px;
+}
+
+.close-button:hover {
+  background: #ffffff30;
+}
+
+/* MODAL MATNLARI */
+
+.modal-icon {
+  font-size: 48px;
+}
+
+.modal-card h2 {
+  margin-top: 15px;
+  color: #ffe5a6;
+  font-size: 23px;
+}
+
+.modal-card p {
+  margin-top: 12px;
+  color: #d5e2f4;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* DAVOM ETISH */
+
+.continue-button {
+  margin-top: 24px;
+  padding: 13px 25px;
+
+  border: 1px solid #ffe5a6;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #ffe5a6, #d39432);
+  color: #15213a;
+
+  font-weight: 800;
+}
+
+.continue-button:hover {
+  filter: brightness(1.1);
+}
+
+/* KICHIK EKRANLAR */
+
+@media (max-width: 600px) {
+  .modal-card {
+    padding: 34px 20px 25px;
+  }
+
+  .modal-card h2 {
+    font-size: 19px;
+  }
+
+  .modal-card p {
+    font-size: 13px;
+  }
+}
+
+/* HARAKATNI KAMAYTIRISH */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================================
+   NAZARIY SAYOHAT
+   Asl rasm: 1672 x 941
+========================================= */
+
+.theory-page {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #050b18;
+}
+
+.theory-stage {
+  position: relative;
+  container-type: inline-size;
+  width: min(100vw, calc(100dvh * 1672 / 941));
+  aspect-ratio: 1672 / 941;
+  flex: none;
+  overflow: hidden;
+}
+
+/* AMALIY QISM: 6 HUDUDLI XARITA */
+
+.territories-page {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #050b18;
+}
+
+.territories-stage {
+  position: relative;
+  width: min(100vw, calc(100dvh * 1671 / 941));
+  aspect-ratio: 1671 / 941;
+  flex: none;
+  overflow: hidden;
+  background: #071329;
+}
+
+.territories-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+.territories-hotspots {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+.theory-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.theory-hotspots {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* .hit qoidalari bosh sahifa CSS faylida mavjud.
+   Bu yerda ularni takrorlamaymiz. */
+
+/* DARS OYNASI */
+
+.theory-lesson-overlay {
+  position: fixed;
+  inset: 0;
+  /* rasmli dars sahifasidan (60) yuqorida turishi kerak */
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(3, 7, 28, 0.78);
+  backdrop-filter: blur(7px);
+}
+
+.theory-lesson-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(850px, 96vw);
+  max-height: min(780px, 92dvh);
+  padding: 30px;
+  overflow: hidden;
+  border: 3px solid #e9b956;
+  border-radius: 26px;
+  background: radial-gradient(circle at top, #244e91 0%, transparent 60%),
+    linear-gradient(145deg, #131d58, #080f31);
+  box-shadow: 0 0 25px #ffc75e88, 0 0 55px #417aff55, 0 24px 70px #000b;
+  color: #fff;
+}
+
+.theory-lesson-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-right: 35px;
+  color: #ffe5a0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.theory-lesson-card h2 {
+  margin: 15px 0 20px;
+  color: #ffe19a;
+  font-size: clamp(22px, 3vw, 32px);
+  text-align: center;
+  text-shadow: 0 0 14px #edb54c77;
+}
+
+.theory-lesson-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 18px 20px;
+  border: 1px solid #5f8eea;
+  border-radius: 16px;
+  background: #f5f7ff;
+  color: #152344;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.theory-lesson-content h3 {
+  margin: 16px 0 9px;
+  color: #243d87;
+  font-size: 19px;
+}
+
+.theory-lesson-content h3:first-child {
+  margin-top: 0;
+}
+
+.theory-lesson-content p {
+  margin-bottom: 12px;
+}
+
+.theory-lesson-content ul,
+.theory-lesson-content ol {
+  margin: 8px 0 15px 24px;
+}
+
+.theory-lesson-content li {
+  margin-bottom: 7px;
+}
+
+.theory-lesson-content .lesson-example {
+  margin: 15px 0;
+  padding: 14px;
+  border-left: 5px solid #e6a52e;
+  border-radius: 10px;
+  background: #fff1c9;
+}
+
+.theory-lesson-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #f6d58b;
+  border-radius: 50%;
+  background: #142657;
+  color: #fff;
+  font-size: 26px;
+}
+
+.theory-lesson-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.theory-lesson-footer button {
+  min-width: 120px;
+  padding: 12px 18px;
+  border: 1px solid #ffd979;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #ffe99c, #e4a332);
+  color: #172344;
+  font-weight: 800;
+}
+
+.theory-lesson-footer button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#theoryLessonCounter {
+  font-weight: bold;
+  color: #ffe5a0;
+}
+
+@media (max-width: 600px) {
+  .theory-lesson-overlay {
+    padding: 8px;
+  }
+
+  .theory-lesson-card {
+    padding: 20px 12px 14px;
+    max-height: 95dvh;
+  }
+
+  .theory-lesson-content {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .theory-lesson-footer button {
+    min-width: 0;
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   3D NAZARIY DARS SAHIFASI
+   Rasm o‘lchami: 1536 × 1024
+========================================= */
+
+.lesson-visual-page {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #050b18;
+}
+
+.lesson-visual-stage {
+  position: relative;
+  container-type: inline-size;
+  width: min(100vw, calc(100dvh * 1536 / 1024));
+  aspect-ratio: 1536 / 1024;
+  flex: none;
+  overflow: hidden;
+  background: #071329;
+}
+
+.lesson-visual-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+.lesson-visual-hotspots {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   JONLI PROGRESS (rasmdagi qotib qolgan progress ustidan)
+========================================= */
+
+.live-progress {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  justify-content: center;
+  align-content: center;
+  column-gap: 0.6em;
+  row-gap: 0.35em;
+  padding: 0 1.4em;
+  border: 1px solid #7fa6ff66;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #16285e, #0b1640);
+  box-shadow: inset 0 0 12px #3d6dff55;
+  color: #f3f6ff;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.lp-label {
+  justify-self: end;
+}
+
+.lp-value {
+  color: #ffd45e;
+  justify-self: start;
+}
+
+.lp-track {
+  grid-column: 1 / -1;
+  height: 0.45em;
+  border-radius: 999px;
+  background: #ffffff26;
+  overflow: hidden;
+}
+
+.lp-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ffe28a, #f0a826);
+  box-shadow: 0 0 8px #ffc24a;
+  transition: width 0.5s ease;
+}
+
+/* Nazariy qism rasmi: 1672 × 941 */
+.theory-progress {
+  left: 19.1%;
+  top: 89%;
+  width: 40.7%;
+  height: 5.9%;
+  font-size: 1.15cqw;
+}
+
+/* Dars rasmlari: 1536 × 1024 */
+.lesson-progress {
+  left: 67.1%;
+  top: 1.2%;
+  width: 25.1%;
+  height: 5.5%;
+  font-size: 1cqw;
+}
+
+/* Darsni matn ko‘rinishida ochish tugmasi */
+.lesson-text-button {
+  position: absolute;
+  z-index: 3;
+  left: 23.4%;
+  top: 1.7%;
+  height: 4.9%;
+  padding: 0 1.1em;
+  border: 1px solid #ffd979;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe99c, #e4a332);
+  color: #172344;
+  font-size: 1.15cqw;
+  font-weight: 800;
+  box-shadow: 0 0 10px #ffc24a88;
+}
+
+.lesson-text-button:hover,
+.lesson-text-button:focus-visible {
+  filter: brightness(1.08);
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Matnli oyna tugmalari */
+.theory-lesson-footer span {
+  color: #ffe5a0;
+  font-weight: bold;
+}
+
+/* =========================================
+   QISQA XABAR (TOAST)
+========================================= */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 200;
+  max-width: min(640px, 92vw);
+  padding: 14px 22px;
+  border: 1px solid #ffd979;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1b2f66, #0b1640);
+  box-shadow: 0 0 20px #ffc24a66, 0 18px 40px #000a;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.toast-show {
+  animation: toastIn 0.25s ease;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+}
+
+/* =========================================
+   YAKUNIY TEST
+========================================= */
+
+.quiz-page {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(3, 7, 28, 0.86);
+  backdrop-filter: blur(8px);
+}
+
+.quiz-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(860px, 96vw);
+  max-height: 94dvh;
+  border: 3px solid #e9b956;
+  border-radius: 26px;
+  background: radial-gradient(circle at top, #244e91 0%, transparent 60%),
+    linear-gradient(145deg, #131d58, #080f31);
+  box-shadow: 0 0 25px #ffc75e88, 0 0 55px #417aff55, 0 24px 70px #000b;
+  animation: modalAppear 0.22s ease;
+}
+
+.quiz-body {
+  overflow-y: auto;
+  padding: 30px 32px 26px;
+}
+
+.quiz-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #f6d58b;
+  border-radius: 50%;
+  background: #142657;
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.quiz-eyebrow {
+  color: #ffd45e;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.quiz-title {
+  margin: 8px 0 6px;
+  color: #ffe19a;
+  font-size: clamp(24px, 3.4vw, 34px);
+  text-align: center;
+  text-shadow: 0 0 14px #edb54c77;
+}
+
+.quiz-lead {
+  margin: 0 auto 20px;
+  max-width: 600px;
+  color: #d5e2f4;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.quiz-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.quiz-fact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 8px;
+  border: 1px solid #5f8eea88;
+  border-radius: 14px;
+  background: #ffffff10;
+  text-align: center;
+}
+
+.quiz-fact-icon {
+  font-size: 24px;
+}
+
+.quiz-fact-label {
+  color: #b9c9ea;
+  font-size: 13px;
+}
+
+.quiz-fact-value {
+  color: #fff;
+  font-size: 18px;
+}
+
+.quiz-scale {
+  width: min(420px, 100%);
+  margin: 0 auto;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f5f7ff;
+  color: #152344;
+  font-size: 15px;
+}
+
+.quiz-scale th,
+.quiz-scale td {
+  padding: 8px 14px;
+  text-align: center;
+}
+
+.quiz-scale th {
+  background: #243d87;
+  color: #fff;
+}
+
+.quiz-scale tr:nth-child(2) td { background: #dff5e1; }
+.quiz-scale tr:nth-child(3) td { background: #e3ecff; }
+.quiz-scale tr:nth-child(4) td { background: #fff1c9; }
+.quiz-scale tr:nth-child(5) td { background: #ffe0e0; }
+
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.quiz-nav {
+  justify-content: space-between;
+}
+
+.quiz-btn {
+  min-width: 130px;
+  padding: 12px 20px;
+  border: 1px solid #8fb0ff;
+  border-radius: 28px;
+  background: #ffffff14;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.quiz-btn:hover:not(:disabled) {
+  background: #ffffff26;
+}
+
+.quiz-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.quiz-btn-primary {
+  border-color: #ffd979;
+  background: linear-gradient(135deg, #ffe99c, #e4a332);
+  color: #172344;
+}
+
+.quiz-btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #fff0b8, #eeb040);
+}
+
+.quiz-btn-finish {
+  border-color: #7ee2a0;
+  background: linear-gradient(135deg, #8ff0b0, #2fae63);
+  color: #0d2a1a;
+}
+
+.quiz-btn-finish:hover:not(:disabled) {
+  background: linear-gradient(135deg, #a6f5c2, #38bd6f);
+}
+
+.quiz-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-right: 44px;
+}
+
+.quiz-qnum {
+  color: #ffe19a;
+  font-size: 22px;
+}
+
+.quiz-answered {
+  color: #b9c9ea;
+  font-size: 14px;
+}
+
+.quiz-timer {
+  min-width: 84px;
+  padding: 6px 12px;
+  border: 1px solid #ffd979;
+  border-radius: 999px;
+  background: #0b1640;
+  color: #ffd45e;
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.quiz-timer-low {
+  border-color: #ff8a8a;
+  color: #ff9d9d;
+}
+
+.quiz-track {
+  height: 8px;
+  margin: 14px 0 20px;
+  border-radius: 999px;
+  background: #ffffff1f;
+  overflow: hidden;
+}
+
+.quiz-track-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ffe28a, #f0a826);
+  transition: width 0.3s ease;
+}
+
+.quiz-question {
+  margin-bottom: 16px;
+  color: #fff;
+  font-size: clamp(18px, 2.2vw, 22px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 10px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #5f8eea88;
+  border-radius: 14px;
+  background: #f5f7ff;
+  color: #152344;
+  font-size: 17px;
+  text-align: left;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.quiz-option:hover {
+  border-color: #e6a52e;
+}
+
+.quiz-option:focus-visible {
+  outline: 3px solid #ffd45e;
+  outline-offset: 2px;
+}
+
+.quiz-option.selected {
+  border-color: #e6a52e;
+  background: #fff1c9;
+  box-shadow: 0 0 0 2px #e6a52e55;
+}
+
+.quiz-letter {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #243d87;
+  color: #fff;
+  font-weight: 800;
+}
+
+.quiz-option.selected .quiz-letter {
+  background: #d38a12;
+}
+
+.quiz-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.quiz-dot {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #8fb0ff88;
+  border-radius: 50%;
+  background: #ffffff12;
+  color: #d5e2f4;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.quiz-dot.done {
+  border-color: #e6a52e;
+  background: #e6a52e;
+  color: #172344;
+}
+
+.quiz-dot.current {
+  outline: 3px solid #fff;
+  outline-offset: 1px;
+}
+
+.quiz-confirm {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid #ffd979;
+  border-radius: 14px;
+  background: #fff1c9;
+  color: #3a2a00;
+  font-weight: 700;
+  text-align: center;
+}
+
+.quiz-confirm .quiz-actions {
+  margin-top: 12px;
+}
+
+.quiz-confirm .quiz-btn:not(.quiz-btn-primary):not(.quiz-btn-finish) {
+  border-color: #8a6a1a;
+  background: #fff8e1;
+  color: #3a2a00;
+}
+
+.quiz-result {
+  margin: 14px auto 8px;
+  max-width: 560px;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.quiz-result-great { background: #dff5e1; color: #10391d; }
+.quiz-result-good { background: #e3ecff; color: #14275a; }
+.quiz-result-ok { background: #fff1c9; color: #3a2a00; }
+.quiz-result-bad { background: #ffe0e0; color: #5a1414; }
+
+.quiz-score {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.quiz-grade {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.quiz-result-meta {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.quiz-subtitle {
+  margin: 22px 0 10px;
+  color: #ffe19a;
+  font-size: 19px;
+}
+
+.quiz-review {
+  display: grid;
+  gap: 10px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.quiz-review li {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f5f7ff;
+  color: #152344;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.quiz-review-q {
+  font-weight: 700;
+}
+
+.quiz-review-given {
+  color: #a32020;
+}
+
+.quiz-review-right {
+  color: #17692f;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .quiz-body {
+    padding: 24px 16px 18px;
+  }
+
+  .quiz-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quiz-top {
+    flex-wrap: wrap;
+  }
+
+  .quiz-btn {
+    min-width: 0;
+    flex: 1;
+  }
+}
