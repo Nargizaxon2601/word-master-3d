@@ -161,10 +161,17 @@ function goHome() {
     modal,
     territoriesPage,
     theoryPage,
+    document.getElementById("region1Page"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
   currentPage = null;
+}
+
+/* HUDUD SAHIFALARINI YOPISH */
+
+function hideRegionPages() {
+  document.querySelectorAll(".region-page").forEach((el) => el.classList.add("hidden"));
 }
 
 /* BO‘LIMNI OCHISH */
@@ -177,12 +184,14 @@ function openPage(pageName) {
   if (pageName === "territories") {
     modal.classList.add("hidden");
     theoryPage.classList.add("hidden");
+    hideRegionPages();
     territoriesPage.classList.remove("hidden");
     return;
   }
   if (pageName === "theory") {
     modal.classList.add("hidden");
     territoriesPage.classList.add("hidden");
+    hideRegionPages();
     theoryPage.classList.remove("hidden");
     return;
   }
@@ -250,6 +259,13 @@ modal.addEventListener("click", (event) => {
 /* DAVOM ETISH */
 
 continueButton.addEventListener("click", () => {
+  if (currentPage && currentPage.startsWith("r1stage:")) {
+    const stageNumber = Number(currentPage.split(":")[1]);
+    closeModal();
+    startRegion1Stage(stageNumber);
+    return;
+  }
+
   if (currentPage === "competition") {
     closeModal();
     openQuiz();
@@ -282,7 +298,11 @@ if (territoriesHotspots) {
   const activateTerritoriesHotspot = (target) => {
     const region = target.closest("[data-region]");
     if (region) {
-      openPage("region" + region.dataset.region);
+      if (region.dataset.region === "1" && typeof openRegion1 === "function") {
+        openRegion1();
+      } else {
+        openPage("region" + region.dataset.region);
+      }
       return;
     }
     const action = target.closest("[data-territories-action]");
@@ -1016,6 +1036,11 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const region1Page = document.getElementById("region1Page");
+  if (region1Page && !region1Page.classList.contains("hidden")) {
+    openPage("territories");
     return;
   }
   if (!territoriesPage.classList.contains("hidden")) {

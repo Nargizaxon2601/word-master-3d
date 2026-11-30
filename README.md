@@ -7,6 +7,7 @@
 ## Bo‘limlar
 - **Nazariy qism** — 9 ta dars (rasmli va matnli ko‘rinish), jonli progress.
 - **Amaliy qism** — 6 hududli sarguzasht xaritasi (9-darsdan keyin avtomatik ochiladi).
+- **1-hudud: Hujjatlar qirolligi** — 10 ta bosqich, yulduzlar, ketma-ket ochilish, hudud kaliti.
 - **Yakuniy test** — 20 savol, 30 daqiqa, 100 ball, o‘tish chegarasi 70 ball.
 
 ## Ishga tushirish

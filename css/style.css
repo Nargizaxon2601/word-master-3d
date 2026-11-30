@@ -1110,3 +1110,201 @@ button {
     flex: 1;
   }
 }
+
+/* =========================================
+   HUDUD SAHIFALARI (1-hudud: 1672 × 941)
+========================================= */
+
+.region-page {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #050b18;
+}
+
+.region-stage {
+  position: relative;
+  width: min(100vw, calc(100dvh * 1672 / 941));
+  aspect-ratio: 1672 / 941;
+  flex: none;
+  overflow: hidden;
+  background: #071329;
+  container-type: inline-size;
+}
+
+.region-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  user-select: none;
+}
+
+.region-hotspots {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+}
+
+.r1-stage.r1-locked {
+  cursor: not-allowed;
+}
+
+/* O‘yin rejimi tugmalari ustidagi jonli ramka */
+.r1-mode {
+  position: absolute;
+  z-index: 2;
+  top: 90.5%;
+  height: 7.8%;
+  border-radius: 0.9cqw;
+  pointer-events: none;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  background: rgba(5, 10, 30, 0.55);
+}
+
+.r1-mode-single {
+  left: 15.85%;
+  width: 10.3%;
+}
+
+.r1-mode-team {
+  left: 26.9%;
+  width: 10.05%;
+}
+
+.r1-mode.selected {
+  background: transparent;
+  box-shadow: 0 0 0 0.25cqw #7cff9e, 0 0 1.2cqw #7cff9eaa;
+}
+
+/* Pastki "Hudud progressi" */
+.r1-progress {
+  position: absolute;
+  z-index: 2;
+  left: 39%;
+  top: 91.2%;
+  width: 28.1%;
+  height: 6.8%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #14245a, #0b1640);
+  pointer-events: none;
+}
+
+.r1-progress-line {
+  position: absolute;
+  left: 5.1%;
+  width: 88.9%;
+  top: 50%;
+  height: 0.25cqw;
+  transform: translateY(-50%);
+  background: #ffffff33;
+  border-radius: 999px;
+}
+
+.r1-progress-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #7cff9e, #ffd45e);
+  border-radius: inherit;
+  transition: width 0.5s ease;
+}
+
+.r1-dot {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.1cqw;
+  height: 2.1cqw;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1cqw;
+  font-weight: 800;
+}
+
+.r1-dot.done {
+  background: radial-gradient(circle at 35% 30%, #a6ffbf, #23a653);
+  color: #06301a;
+  box-shadow: 0 0 0.6cqw #7cff9e;
+}
+
+.r1-dot.current {
+  background: radial-gradient(circle at 35% 30%, #fff1b0, #e3a020);
+  color: #3a2400;
+  box-shadow: 0 0 0.8cqw #ffd45e;
+}
+
+.r1-dot.locked {
+  background: #2a3a73;
+  color: #c3cdee;
+  border: 0.1cqw solid #8796c8;
+}
+
+/* Yulduzlar va kalit hisoblagichlari */
+.r1-counter {
+  position: absolute;
+  z-index: 2;
+  top: 92.8%;
+  height: 4.2%;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #14245a, #0b1640);
+  border: 0.08cqw solid #8fb0ff88;
+  color: #fff;
+  font-size: 1.45cqw;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+.r1-stars {
+  left: 72.55%;
+  width: 7.4%;
+}
+
+.r1-key {
+  left: 89.6%;
+  width: 7.1%;
+}
+
+/* Bosqich kartalaridagi belgilar */
+.r1-stage-marks {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.r1-badge {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 1.9cqw;
+  height: 1.9cqw;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1cqw;
+  font-weight: 900;
+}
+
+.r1-badge.locked {
+  background: #0b1640e6;
+  border: 0.1cqw solid #ffd979;
+}
+
+.r1-badge.done {
+  background: radial-gradient(circle at 35% 30%, #a6ffbf, #23a653);
+  color: #06301a;
+  border: 0.1cqw solid #e9fff0;
+  box-shadow: 0 0 0.6cqw #7cff9e;
+}
