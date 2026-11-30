@@ -162,6 +162,8 @@ function goHome() {
     territoriesPage,
     theoryPage,
     document.getElementById("region1Page"),
+    document.getElementById("stage1Page"),
+    document.getElementById("missionPage"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1036,6 +1038,16 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const missionPage = document.getElementById("missionPage");
+  if (missionPage && !missionPage.classList.contains("hidden")) {
+    closeMission();
+    return;
+  }
+  const stage1Page = document.getElementById("stage1Page");
+  if (stage1Page && !stage1Page.classList.contains("hidden")) {
+    backToRegion1Map();
     return;
   }
   const region1Page = document.getElementById("region1Page");

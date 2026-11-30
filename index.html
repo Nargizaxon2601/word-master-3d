@@ -413,6 +413,42 @@
         </div>
       </section>
 
+      <!-- 1-HUDUD, 1-BOSQICH: MUAMMOLI VAZIYAT ("Qirollik e’loni") -->
+      <section id="stage1Page" class="region-page hidden" aria-label="1-metod: Muammoli vaziyat">
+        <div class="region-stage">
+          <img class="region-image" src="assets/images/hudud-1-bosqich-1.webp" alt="1-metod: Muammoli vaziyat — Qirollik e’loni missiyasi" draggable="false" />
+          <div class="r1-stage-marks" id="s1StepMarks" aria-hidden="true"></div>
+          <button type="button" class="region-back-button" id="s1BackButton">← 1-hudud xaritasi</button>
+          <svg class="region-hotspots" id="stage1Hotspots" viewBox="0 0 1672 941" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-label="Missiya boshqaruvlari">
+            <rect class="hit" x="10" y="8" width="305" height="58" rx="28" data-s1-action="home" aria-label="Bosh sahifa" />
+            <rect class="hit" x="10" y="95" width="490" height="385" rx="60" data-s1-action="zuko" aria-label="ZUKO" />
+            <rect class="hit" x="525" y="215" width="550" height="205" rx="40" data-s1-action="task" aria-label="Missiya vazifasi" />
+            <rect class="hit" x="1080" y="190" width="255" height="240" rx="30" data-s1-action="result" aria-label="Kutilayotgan natija" />
+            <rect class="hit" x="1345" y="70" width="320" height="480" rx="60" data-s1-action="hero" aria-label="Qahramon" />
+            <rect class="hit" x="5" y="660" width="405" height="270" rx="40" data-s1-action="content" aria-label="Missiya mazmuni" />
+            <rect class="hit" x="300" y="455" width="245" height="235" rx="40" data-s1-step="1" aria-label="1-qadam: Vaziyatni tahlil qil" />
+            <rect class="hit" x="620" y="465" width="250" height="245" rx="40" data-s1-step="2" aria-label="2-qadam: Yechimni tanla" />
+            <rect class="hit" x="900" y="465" width="270" height="245" rx="40" data-s1-step="3" aria-label="3-qadam: Word’da amalda bajar" />
+            <rect class="hit" x="1215" y="460" width="245" height="250" rx="40" data-s1-step="4" aria-label="4-qadam: Natijani topshir" />
+            <rect class="hit" x="510" y="755" width="640" height="150" rx="50" data-s1-action="reward" aria-label="Mukofot" />
+            <rect class="hit" x="1205" y="785" width="440" height="100" rx="50" data-s1-action="start" aria-label="Missiyani boshlash" />
+            <circle class="hit" cx="1405" cy="37" r="28" data-s1-action="winners" aria-label="Mukofotlar" />
+            <circle class="hit" cx="1483" cy="37" r="28" data-s1-action="team" aria-label="Jamoa" />
+            <circle class="hit" cx="1556" cy="37" r="28" data-s1-action="sound" aria-label="Ovoz" />
+            <circle class="hit" cx="1628" cy="37" r="28" data-s1-action="settings" aria-label="Sozlamalar" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- MISSIYA OYNASI (4 qadam) -->
+      <section id="missionPage" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="missionTitle">
+        <div class="mission-card">
+          <button type="button" class="quiz-close" id="missionClose" aria-label="Missiya oynasini yopish">×</button>
+          <div class="mission-steps" id="missionSteps"></div>
+          <div class="mission-body" id="missionBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -793,5 +829,6 @@
     <script src="js/quiz.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/region1.js" defer></script>
+    <script src="js/stage1.js" defer></script>
   </body>
 </html>
