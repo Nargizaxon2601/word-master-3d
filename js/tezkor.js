@@ -122,6 +122,10 @@ function closeTezkor() {
   tzStopTimer();
   tezkorGame.classList.add("hidden");
   tezkorPage.classList.add("hidden");
+  if (window.stageReturn === "region1" && typeof openRegion1 === "function") {
+    openRegion1();
+    return;
+  }
   if (typeof openKlaster === "function") openKlaster();
 }
 
@@ -178,6 +182,9 @@ function tzFinish(timeUp) {
   tz.bonus = timeUp ? 0 : Math.round(tz.timeLeft / 10);
   tz.score += tz.bonus;
   tz.best = Math.max(tz.best, tz.score);
+  // 1-hudud 4-bosqichi: kamida 5 ta topshiriq bajarilsa — o‘tildi
+  const tzStars = tz.correct >= 9 ? 3 : tz.correct >= 7 ? 2 : tz.correct >= 5 ? 1 : 0;
+  if (tzStars > 0 && typeof completeRegion1Stage === "function") completeRegion1Stage(4, tzStars);
   if (window.playerStats) window.playerStats.xp += tz.score;
   tzUpdateLive();
   tzRenderResult(timeUp);

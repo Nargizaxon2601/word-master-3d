@@ -7,10 +7,10 @@
 
 const region1Stages = [
   { icon: "📄", title: "Muammoli vaziyat", task: "Yangi hujjat yaratish" },
-  { icon: "🔍", title: "Izlanish metodi", task: "Hujjatni topish va ochish" },
-  { icon: "🗂️", title: "Tasniflash metodi", task: "Fayllarni nomlash va guruhlash" },
-  { icon: "🧩", title: "Moslashtirish metodi", task: "Buyruqlar va vazifalarni moslashtirish" },
-  { icon: "⏱️", title: "Vaqt sinovi", task: "Tezkor tugmalar (Ctrl+N, Ctrl+O, Ctrl+S)" },
+  { icon: "🔍", title: "Izlanish metodi", task: "«Farqni top» o‘yini — ikki rasm orasidagi 7 ta farqni toping" },
+  { icon: "🗂️", title: "Tasniflash metodi", task: "Klaster — Word buyruqlarini vazifasiga qarab guruhlang" },
+  { icon: "🧩", title: "Moslashtirish metodi", task: "«Tezkor tahrirchi» o‘yini — 3 daqiqada buyruqni vazifaga moslab bajaring" },
+  { icon: "⏱️", title: "Vaqt sinovi", task: "Keys-stadi «Hujjatni tartibga keltiring»" },
   { icon: "🔢", title: "Ketma-ketlik metodi", task: "Hujjat yaratish — nomlash — saqlash — ochish tartibi" },
   { icon: "⚠️", title: "Xatoni top", task: "Hujjatdagi xatolarni aniqlash va tuzatish" },
   { icon: "👩‍🏫", title: "Ustoz va shogird", task: "Amallarni tushuntirish va bajarish" },

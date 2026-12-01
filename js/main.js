@@ -203,6 +203,7 @@ function openPage(pageName) {
 
   // Tafakkur saroyi → "Farqni top" o‘yini
   if (pageName === "thinking" && typeof openFarqGame === "function") {
+    window.stageReturn = null;
     openFarqGame();
     return;
   }

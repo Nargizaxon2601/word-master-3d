@@ -66,6 +66,10 @@ function openKlaster() {
 
 function closeKlaster() {
   klasterPage.classList.add("hidden");
+  if (window.stageReturn === "region1" && typeof openRegion1 === "function") {
+    openRegion1();
+    return;
+  }
   if (typeof openFarqGame === "function") {
     const back = farqState.returnTo;
     openFarqGame();
@@ -229,6 +233,7 @@ function checkKlaster() {
   const first = !klasterState.finished;
   klasterState.finished = true;
   klasterState.bestStars = Math.max(klasterState.bestStars, stars);
+  if (typeof completeRegion1Stage === "function") completeRegion1Stage(3, stars);
   if (first && window.playerStats) window.playerStats.xp += KL_XP;
   renderKlaster();
 

@@ -57,6 +57,10 @@ function openFarqGame() {
 
 function closeFarqGame() {
   farqPage.classList.add("hidden");
+  if (window.stageReturn === "region1" && typeof openRegion1 === "function") {
+    openRegion1();
+    return;
+  }
   if (farqState.returnTo === "territories") openPage("territories");
 }
 
@@ -173,6 +177,7 @@ function checkFarq() {
   const first = !farqState.finished;
   farqState.finished = true;
   farqState.bestStars = Math.max(farqState.bestStars, stars);
+  if (typeof completeRegion1Stage === "function") completeRegion1Stage(2, stars);
   if (first && window.playerStats) {
     window.playerStats.xp += FARQ_XP;
   }

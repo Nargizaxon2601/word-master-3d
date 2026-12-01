@@ -1,0 +1,38 @@
+"use strict";
+
+/* =========================================
+   1-HUDUD BOSQICHLARIGA SAHIFALARNI ULASH
+   1 — Muammoli vaziyat (stage1.js)
+   2 — Farqni top (farq.js)
+   3 — Klaster (klaster.js)
+   4 — Tezkor tahrirchi (tezkor.js)
+   5 — Keys-stadi (keys.js)
+   1-hudud xaritasidan ochilganda «orqaga» tugmalari xaritaga qaytaradi.
+========================================= */
+
+window.stageReturn = null;
+
+function openFromRegion1(openFn) {
+  return () => {
+    window.stageReturn = "region1";
+    hideRegionPages();
+    openFn();
+  };
+}
+
+if (typeof region1StagePages === "object") {
+  if (typeof openFarqGame === "function") region1StagePages[2] = openFromRegion1(openFarqGame);
+  if (typeof openKlaster === "function") region1StagePages[3] = openFromRegion1(openKlaster);
+  if (typeof openTezkor === "function") region1StagePages[4] = openFromRegion1(openTezkor);
+  if (typeof openKeys === "function") region1StagePages[5] = openFromRegion1(openKeys);
+}
+
+/* Boshqa joydan (bosh sahifa, Amaliy qism xaritasi) ochilsa — oddiy qaytish */
+if (typeof openRegion1 === "function") {
+  const originalOpenRegion1 = openRegion1;
+  // xaritaga qaytilganda belgini tozalaymiz
+  window.openRegion1 = function () {
+    window.stageReturn = null;
+    originalOpenRegion1();
+  };
+}

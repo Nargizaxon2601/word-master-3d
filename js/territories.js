@@ -103,6 +103,7 @@ function openTerritoryRegion(n) {
 
   // Tafakkur saroyi: «Farqni top» o‘yini hozircha qulfsiz ochiladi
   if (n === 6 && typeof openFarqGame === "function") {
+    window.stageReturn = null;
     openFarqGame();
     return;
   }

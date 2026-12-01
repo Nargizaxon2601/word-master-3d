@@ -92,6 +92,10 @@ function openKeys() {
 function closeKeys() {
   closeKeysGame();
   keysPage.classList.add("hidden");
+  if (window.stageReturn === "region1" && typeof openRegion1 === "function") {
+    openRegion1();
+    return;
+  }
   if (typeof openTezkor === "function") openTezkor();
 }
 
@@ -615,6 +619,7 @@ function ksSubmit() {
   ksComplete(3);
   const stars = ksStars();
   if (first && window.playerStats) window.playerStats.xp += KS_XP;
+  if (typeof completeRegion1Stage === "function") completeRegion1Stage(5, stars);
   ksRenderSteps();
   ksBody.replaceChildren();
   ksHeader("Keys yechildi", "🎉 Hujjat tartibga keltirildi!", null);
