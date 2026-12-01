@@ -199,6 +199,12 @@ function openPage(pageName) {
     return;
   }
 
+  // Tafakkur saroyi → "Farqni top" o‘yini
+  if (pageName === "thinking" && typeof openFarqGame === "function") {
+    openFarqGame();
+    return;
+  }
+
   const page = pages[pageName];
 
   if (!page) {
@@ -1043,6 +1049,11 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const farqPage = document.getElementById("farqPage");
+  if (farqPage && !farqPage.classList.contains("hidden")) {
+    closeFarqGame();
     return;
   }
   const missionPage = document.getElementById("missionPage");

@@ -2084,3 +2084,98 @@ button {
   font-weight: 800;
   pointer-events: none;
 }
+
+/* =========================================
+   TAFAKKUR SAROYI · FARQNI TOP (1280 × 720)
+========================================= */
+
+.farq-page {
+  z-index: 58;
+}
+
+.farq-stage {
+  position: relative;
+  width: min(100vw, calc(100dvh * 1280 / 720));
+  aspect-ratio: 1280 / 720;
+  flex: none;
+  overflow: hidden;
+  background: #120a2e;
+  container-type: inline-size;
+}
+
+.farq-svg {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+}
+
+.farq-area {
+  fill: transparent;
+  cursor: crosshair;
+}
+
+.farq-ring {
+  fill: none;
+  stroke: #39e46f;
+  stroke-width: 5;
+  filter: drop-shadow(0 0 4px #39e46f);
+  pointer-events: none;
+  animation: farqRing 0.35s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes farqRing {
+  from {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.farq-miss {
+  pointer-events: none;
+  animation: farqMiss 0.7s ease forwards;
+}
+
+.farq-miss text {
+  fill: #ff4d4d;
+  font-size: 42px;
+  font-weight: 900;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+}
+
+@keyframes farqMiss {
+  to {
+    opacity: 0;
+  }
+}
+
+.farq-dots {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.farq-dot {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 3.3cqw;
+  height: 3.3cqw;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.8cqw;
+  font-weight: 900;
+}
+
+.farq-dot.found {
+  background: radial-gradient(circle at 35% 30%, #a6ffbf, #23a653);
+  color: #06301a;
+  box-shadow: 0 0 1cqw #7cff9e;
+  animation: farqRing 0.35s ease;
+}
