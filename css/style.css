@@ -2179,3 +2179,131 @@ button {
   box-shadow: 0 0 1cqw #7cff9e;
   animation: farqRing 0.35s ease;
 }
+
+/* Qayta o‘ynash tugmasi (Tafakkur saroyi o‘yinlari) */
+.farq-replay {
+  position: absolute;
+  z-index: 5;
+  left: 7.8%;
+  top: 89.6%;
+  height: 6.2%;
+  padding: 0 1.1em;
+  border: 1px solid #ffd979;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe99c, #e4a332);
+  color: #172344;
+  font-size: 1.25cqw;
+  font-weight: 800;
+  box-shadow: 0 0 10px #ffc24a88;
+}
+
+/* =========================================
+   TAFAKKUR SAROYI · KLASTER (1280 × 720)
+========================================= */
+
+.kl-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.kl-svg {
+  pointer-events: none;
+}
+
+.kl-svg .hit {
+  pointer-events: auto;
+}
+
+.kl-box {
+  position: absolute;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.kl-box.ready {
+  box-shadow: 0 0 0 0.2cqw #ffffffaa, 0 0 1.4cqw #ffd45e;
+  animation: klReady 1.2s ease-in-out infinite;
+}
+
+.kl-box.over,
+.kl-box:focus-visible {
+  background: #ffffff22;
+  outline: none;
+  box-shadow: 0 0 0 0.3cqw #ffd45e, 0 0 1.6cqw #ffd45e;
+}
+
+@keyframes klReady {
+  50% {
+    box-shadow: 0 0 0 0.2cqw #ffffffdd, 0 0 2.2cqw #ffd45e;
+  }
+}
+
+.kl-slot {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 0.3cqw;
+  padding: 0.2cqw 0.5cqw;
+  pointer-events: none;
+}
+
+.kl-pill {
+  padding: 0.25cqw 0.7cqw;
+  border: 0.1cqw solid #243d87;
+  border-radius: 999px;
+  background: #fff;
+  color: #152344;
+  font-size: 1.05cqw;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: auto;
+  box-shadow: 0 0.15cqw 0.4cqw #0003;
+  animation: farqRing 0.25s ease;
+}
+
+.kl-pill.ok {
+  border-color: #23a653;
+  background: #dff5e1;
+  color: #0f4a24;
+  cursor: default;
+}
+
+.kl-pill.bad {
+  border-color: #d64545;
+  background: #ffe0e0;
+  color: #7a1414;
+  animation: s1Shake 0.3s ease 2;
+}
+
+.kl-chip {
+  position: absolute;
+  border: 0;
+  border-radius: 1.6cqw;
+  background: transparent;
+  cursor: grab;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.kl-chip:hover:not(.used),
+.kl-chip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.2cqw #ffd45e;
+}
+
+.kl-chip.selected {
+  box-shadow: 0 0 0 0.3cqw #ffd45e, 0 0 1.6cqw #ffd45e;
+  background: #ffd45e33;
+}
+
+.kl-chip.used {
+  background: rgba(10, 16, 48, 0.68);
+  cursor: default;
+}

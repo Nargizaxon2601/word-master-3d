@@ -1051,6 +1051,11 @@ document.addEventListener("keydown", (event) => {
     closeLessonVisualPage();
     return;
   }
+  const klasterPage = document.getElementById("klasterPage");
+  if (klasterPage && !klasterPage.classList.contains("hidden")) {
+    closeKlaster();
+    return;
+  }
   const farqPage = document.getElementById("farqPage");
   if (farqPage && !farqPage.classList.contains("hidden")) {
     closeFarqGame();

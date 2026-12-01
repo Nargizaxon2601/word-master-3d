@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261201b" />
+    <link rel="stylesheet" href="css/style.css?v=20261201c" />
   </head>
 
   <body>
@@ -477,6 +477,7 @@
         <div class="farq-stage">
           <img class="region-image" src="assets/images/tafakkur-farqni-top.webp" alt="Ikki xona rasmi: ular orasidagi farqlarni toping" draggable="false" />
           <div class="farq-dots" id="farqDots" aria-live="polite"></div>
+          <button type="button" class="farq-replay hidden" id="farqReplay">↻ Qayta o‘ynash</button>
           <svg class="farq-svg" id="farqSvg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
             <rect class="farq-area" x="330" y="178" width="442" height="383" data-farq-side="L" aria-hidden="true" />
             <rect class="farq-area" x="805" y="178" width="442" height="383" data-farq-side="R" aria-hidden="true" />
@@ -486,6 +487,21 @@
             <rect class="hit" x="55" y="575" width="190" height="52" rx="20" data-farq-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
             <rect class="hit" x="935" y="95" width="275" height="52" rx="24" data-farq-action="method" tabindex="0" role="button" aria-label="O‘yinli metod haqida" />
             <rect class="hit" x="995" y="620" width="250" height="75" rx="36" data-farq-action="check" tabindex="0" role="button" aria-label="Tekshirish" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- TAFAKKUR SAROYI · 3-QISM: KLASTER METODI -->
+      <section id="klasterPage" class="region-page farq-page hidden" aria-label="Tafakkur saroyi — 3-qism: Klaster metodi">
+        <div class="farq-stage" id="klasterStage">
+          <img class="region-image" src="assets/images/tafakkur-klaster.webp" alt="Klaster: Microsoft Word buyruqlari va ularning vazifalari" draggable="false" />
+          <div class="kl-layer" id="klasterLayer"></div>
+          <svg class="farq-svg kl-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <circle class="hit" cx="50" cy="673" r="30" data-kl-action="back" tabindex="0" role="button" aria-label="Orqaga: 2-qism" />
+            <rect class="hit" x="40" y="150" width="260" height="420" rx="40" data-kl-action="zuko" tabindex="0" role="button" aria-label="ZUKO maslahati" />
+            <rect class="hit" x="60" y="580" width="175" height="50" rx="20" data-kl-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="945" y="70" width="305" height="75" rx="30" data-kl-action="method" tabindex="0" role="button" aria-label="Ta’limiy metod haqida" />
+            <rect class="hit" x="1058" y="610" width="205" height="64" rx="32" data-kl-action="check" tabindex="0" role="button" aria-label="Tekshirish" />
           </svg>
         </div>
       </section>
@@ -867,11 +883,12 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261201b" defer></script>
-    <script src="js/main.js?v=20261201b" defer></script>
-    <script src="js/region1.js?v=20261201b" defer></script>
-    <script src="js/stage1.js?v=20261201b" defer></script>
-    <script src="js/territories.js?v=20261201b" defer></script>
-    <script src="js/farq.js?v=20261201b" defer></script>
+    <script src="js/quiz.js?v=20261201c" defer></script>
+    <script src="js/main.js?v=20261201c" defer></script>
+    <script src="js/region1.js?v=20261201c" defer></script>
+    <script src="js/stage1.js?v=20261201c" defer></script>
+    <script src="js/territories.js?v=20261201c" defer></script>
+    <script src="js/farq.js?v=20261201c" defer></script>
+    <script src="js/klaster.js?v=20261201c" defer></script>
   </body>
 </html>

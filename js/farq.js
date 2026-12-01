@@ -94,6 +94,9 @@ function renderFarq() {
     dot.style.top = (FARQ_DOT_Y / 720) * 100 + "%";
     farqDotsBox.append(dot);
   });
+  const replay = document.getElementById("farqReplay");
+  if (replay) replay.classList.toggle("hidden", !farqState.finished);
+
   farqDotsBox.setAttribute(
     "aria-label",
     "Topilgan farqlar: " + farqState.found.size + " / " + FARQ_REQUIRED
@@ -173,6 +176,7 @@ function checkFarq() {
   if (first && window.playerStats) {
     window.playerStats.xp += FARQ_XP;
   }
+  renderFarq();
 
   previousFocus = document.activeElement;
   currentPage = "farq-result";
@@ -183,7 +187,7 @@ function checkFarq() {
     "★".repeat(stars) + "☆".repeat(3 - stars) +
     (first ? ". Mukofot: +" + FARQ_XP + " XP." : ".") +
     " Farqlar: " + [...farqState.found].sort((a, b) => a - b).map((i) => farqDifferences[i].name).join("; ") + ".";
-  continueButton.textContent = "Qayta o‘ynash ↻";
+  continueButton.textContent = "3-qism: Klaster metodi →";
   modal.classList.remove("hidden");
   closeButton.focus();
 }
@@ -222,13 +226,19 @@ if (farqSvg) {
     });
   });
 
-  // natija oynasidagi "Qayta o‘ynash"
+  // natija oynasidagi "3-qism" tugmasi
   continueButton.addEventListener("click", () => {
     if (currentPage === "farq-result") {
       closeModal();
-      resetFarqGame();
+      if (typeof openKlaster === "function") {
+        farqPage.classList.add("hidden");
+        openKlaster();
+      }
     }
   });
+
+  const farqReplay = document.getElementById("farqReplay");
+  farqReplay.addEventListener("click", resetFarqGame);
 
   renderFarq();
 }
