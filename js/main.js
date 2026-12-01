@@ -164,6 +164,7 @@ function goHome() {
     document.getElementById("region1Page"),
     document.getElementById("stage1Page"),
     document.getElementById("missionPage"),
+    document.getElementById("tezkorGame"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1049,6 +1050,16 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const tezkorGame = document.getElementById("tezkorGame");
+  if (tezkorGame && !tezkorGame.classList.contains("hidden")) {
+    requestCloseTezkorGame();
+    return;
+  }
+  const tezkorPage = document.getElementById("tezkorPage");
+  if (tezkorPage && !tezkorPage.classList.contains("hidden")) {
+    closeTezkor();
     return;
   }
   const klasterPage = document.getElementById("klasterPage");

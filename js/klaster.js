@@ -240,7 +240,7 @@ function checkKlaster() {
     "Barcha 8 ta buyruq o‘z guruhiga joylashtirildi. Xatolar: " + klasterState.mistakes + ". Baho: " +
     "★".repeat(stars) + "☆".repeat(3 - stars) + (first ? ". Mukofot: +" + KL_XP + " XP." : ".") +
     " Eslatma: «Chop etish» Fayl menyusida joylashgan, chop etishdan oldin hujjat ko‘rib chiqiladi.";
-  continueButton.textContent = "Qayta o‘ynash ↻";
+  continueButton.textContent = "4-qism: Tezkor tahrirchi →";
   modal.classList.remove("hidden");
   closeButton.focus();
 }
@@ -278,7 +278,10 @@ if (klasterPage) {
   continueButton.addEventListener("click", () => {
     if (currentPage === "klaster-result") {
       closeModal();
-      resetKlaster();
+      if (typeof openTezkor === "function") {
+        klasterPage.classList.add("hidden");
+        openTezkor();
+      }
     }
   });
 
