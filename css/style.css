@@ -2464,3 +2464,77 @@ button {
   color: #c9d6e8;
   text-align: center;
 }
+
+/* =========================================
+   TAFAKKUR SAROYI · KEYS-STADI
+========================================= */
+
+#keysPage {
+  z-index: 58;
+}
+
+.ks-identify {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.ks-file-status {
+  margin-bottom: 6px;
+  color: #ffb4b4;
+  font-weight: 800;
+}
+
+.ks-paper {
+  max-height: 340px;
+}
+
+.ks-problems {
+  display: grid;
+  gap: 10px;
+}
+
+.ks-problem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid #5f8eea88;
+  border-radius: 14px;
+  background: #f5f7ff;
+  color: #152344;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ks-problem input {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  accent-color: #e3a020;
+}
+
+.ks-problem.ok {
+  border-color: #2fae63;
+  background: #dff5e1;
+}
+
+.ks-problem.bad {
+  border-color: #d64545;
+  background: #ffe0e0;
+}
+
+.ks-problem.miss {
+  border-color: #e3a020;
+  background: #fff1c9;
+}
+
+@media (max-width: 860px) {
+  .ks-identify {
+    grid-template-columns: 1fr;
+  }
+}

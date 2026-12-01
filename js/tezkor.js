@@ -530,9 +530,14 @@ function tzRenderResult(timeUp) {
   const row = tzEl("div", "quiz-actions");
   row.append(
     tzBtn("quiz-btn", "↻ Qayta o‘ynash", tzStart),
-    tzBtn("quiz-btn quiz-btn-primary", "Yopish", () => {
+    tzBtn("quiz-btn", "Yopish", () => {
       tezkorGame.classList.add("hidden");
       tzUpdateLive();
+    }),
+    tzBtn("quiz-btn quiz-btn-primary", "5-qism: Keys-stadi →", () => {
+      tezkorGame.classList.add("hidden");
+      tezkorPage.classList.add("hidden");
+      if (typeof openKeys === "function") openKeys();
     })
   );
   tzBody.append(row);

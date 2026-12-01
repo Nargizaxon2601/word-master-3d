@@ -165,6 +165,7 @@ function goHome() {
     document.getElementById("stage1Page"),
     document.getElementById("missionPage"),
     document.getElementById("tezkorGame"),
+    document.getElementById("keysGame"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1050,6 +1051,16 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const keysGame = document.getElementById("keysGame");
+  if (keysGame && !keysGame.classList.contains("hidden")) {
+    closeKeysGame();
+    return;
+  }
+  const keysPage = document.getElementById("keysPage");
+  if (keysPage && !keysPage.classList.contains("hidden")) {
+    closeKeys();
     return;
   }
   const tezkorGame = document.getElementById("tezkorGame");
