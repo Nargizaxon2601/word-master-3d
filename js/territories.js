@@ -101,6 +101,12 @@ function renderTerritories() {
 function openTerritoryRegion(n) {
   const region = territoryRegions[n - 1];
 
+  // Tafakkur saroyi: «Farqni top» o‘yini hozircha qulfsiz ochiladi
+  if (n === 6 && typeof openFarqGame === "function") {
+    openFarqGame();
+    return;
+  }
+
   if (!isTerritoryOpen(n)) {
     showToast(
       "🔒 " + n + "-hudud «" + region.name + "» yopiq. U " + (n - 1) +
