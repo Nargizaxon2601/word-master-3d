@@ -11,7 +11,7 @@ const R2_FIRST = 11;
 const R2_COUNT = 10;
 
 const region2Stages = {
-  11: { icon: "📖", kind: "Metod" },
+  11: { icon: "👥", kind: "Metod", title: "TBL metodi", task: "Jamoaviy o‘qitish: individual test → jamoaviy muhokama → Word’da hujjat → taqdimot → baholash" },
   12: { icon: "🎮", kind: "O‘yin" },
   13: { icon: "📖", kind: "Metod" },
   14: { icon: "🎮", kind: "O‘yin" },

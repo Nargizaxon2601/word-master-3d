@@ -3227,3 +3227,91 @@ button {
   pointer-events: none;
   box-shadow: 0 0 1cqw #ffc24a66;
 }
+
+/* =========================================
+   2-HUDUD · TBL METODI (1672 × 941)
+========================================= */
+
+#tblPage {
+  z-index: 58;
+}
+
+.tbl-start {
+  position: absolute;
+  z-index: 5;
+  left: 86.5%;
+  top: 57.6%;
+  padding: 0.5cqw 1.2cqw;
+  white-space: nowrap;
+  border: 0.12cqw solid #e9fff0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #8ff0b0, #2fae63);
+  color: #0d2a1a;
+  font-size: 1.15cqw;
+  font-weight: 900;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 1.2cqw #7cff9e;
+  animation: s1Pulse 1.8s ease-in-out infinite;
+}
+
+.tbl-team-score {
+  position: absolute;
+  z-index: 3;
+  top: 25%;
+  padding: 0.3cqw 1cqw;
+  border: 0.12cqw solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 1.25cqw;
+  font-weight: 900;
+  pointer-events: none;
+  box-shadow: 0 0.3cqw 0.8cqw #0007;
+}
+
+#tblScore0 {
+  left: 24%;
+}
+
+#tblScore1 {
+  left: 70%;
+}
+
+.tbl-banner {
+  max-width: 860px;
+  margin: 0 auto 12px;
+  padding: 8px 14px;
+  border: 2px solid;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 16px;
+}
+
+.tbl-rate {
+  max-width: 760px;
+  margin: 14px auto 0;
+  text-align: center;
+}
+
+.tbl-stars {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tbl-star {
+  border: 0;
+  background: none;
+  color: #5a6a9a;
+  font-size: 42px;
+  line-height: 1;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.tbl-star.on {
+  color: #ffc93c;
+  text-shadow: 0 0 10px #ffc93c88;
+}
+
+.tbl-star:hover {
+  transform: scale(1.15);
+}
