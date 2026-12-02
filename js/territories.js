@@ -31,6 +31,7 @@ const tHotspots = document.querySelector(".territories-hotspots");
 /* Har bir hudud kaliti olinganmi? (hozircha faqat 1-hududda kalit bor) */
 function hasRegionKey(n) {
   if (n === 1) return typeof region1State === "object" && region1State.keyCollected;
+  if (n === 2) return typeof region2State === "object" && region2State.keyCollected;
   return false;
 }
 
@@ -118,6 +119,10 @@ function openTerritoryRegion(n) {
 
   if (n === 1 && typeof openRegion1 === "function") {
     openRegion1();
+    return;
+  }
+  if (n === 2 && typeof openRegion2 === "function") {
+    openRegion2();
     return;
   }
 

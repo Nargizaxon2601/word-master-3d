@@ -225,11 +225,21 @@ function handleRegion1Action(action) {
     }
     case "key":
       if (region1State.keyCollected) {
-        showToast("🗝️ 1-hudud kaliti allaqachon sizda. Endi 2-hududga o‘ting!");
+        if (typeof openRegion2 === "function") {
+          region1Page.classList.add("hidden");
+          openRegion2();
+        }
       } else if (getRegion1DoneCount() === region1Stages.length) {
         region1State.keyCollected = true;
         renderRegion1();
-        showToast("🎉 Tabriklaymiz! Siz 1-hudud kalitini qo‘lga kiritdingiz!", 5500);
+        if (typeof renderTerritories === "function") renderTerritories();
+        previousFocus = document.activeElement;
+        currentPage = "r1key";
+        modalIcon.textContent = "🗝️";
+        modalTitle.textContent = "1-hudud kaliti qo‘lga kiritildi!";
+        modalDescription.textContent = "Tabriklaymiz! Hujjatlar qirolligi zabt etildi. Endi 2-hudud — «Jamoaviy missiya» ochildi.";
+        continueButton.textContent = "2-hududga o‘tish →";
+        modal.classList.remove("hidden");
       } else {
         showToast(
           "🔒 Kalit 10 ta bosqich bajarilgandan keyin ochiladi. Bajarilgan: " +
@@ -283,6 +293,14 @@ function activateRegion1Hotspot(target) {
   const action = target.closest("[data-r1-action]");
   if (action) handleRegion1Action(action.dataset.r1Action);
 }
+
+continueButton.addEventListener("click", () => {
+  if (currentPage === "r1key") {
+    closeModal();
+    region1Page.classList.add("hidden");
+    if (typeof openRegion2 === "function") openRegion2();
+  }
+});
 
 if (region1Hotspots) {
   makeFocusable(region1Hotspots, "[data-r1-stage], [data-r1-action], [data-r1-mode]");

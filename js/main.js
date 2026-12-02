@@ -1131,6 +1131,11 @@ document.addEventListener("keydown", (event) => {
     backToRegion1Map();
     return;
   }
+  const region2Page = document.getElementById("region2Page");
+  if (region2Page && !region2Page.classList.contains("hidden")) {
+    openPage("territories");
+    return;
+  }
   const region1Page = document.getElementById("region1Page");
   if (region1Page && !region1Page.classList.contains("hidden")) {
     openPage("territories");

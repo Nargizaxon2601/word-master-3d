@@ -3195,3 +3195,35 @@ button {
   stroke: #e3a020;
   stroke-width: 3;
 }
+
+/* =========================================
+   2-HUDUD XARITASI (1670 × 942)
+========================================= */
+
+#region2Page {
+  z-index: 56;
+}
+
+.r2-open {
+  width: 2.6cqw;
+  height: 2.6cqw;
+  font-size: 1.2cqw;
+}
+
+.r2-status {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 13.2%;
+  padding: 0.35cqw 1.2cqw;
+  border: 0.1cqw solid #ffd979;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2a1a5e, #140b38);
+  color: #fff;
+  font-size: 1.15cqw;
+  font-weight: 800;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
+  box-shadow: 0 0 1cqw #ffc24a66;
+}
