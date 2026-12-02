@@ -1056,6 +1056,11 @@ document.addEventListener("keydown", (event) => {
     closeLessonVisualPage();
     return;
   }
+  const vennPage = document.getElementById("vennPage");
+  if (vennPage && !vennPage.classList.contains("hidden")) {
+    closeVenn();
+    return;
+  }
   const esGame = document.getElementById("esGame");
   if (esGame && !esGame.classList.contains("hidden")) {
     requestCloseEsGame();

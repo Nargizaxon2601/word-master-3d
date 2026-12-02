@@ -3075,3 +3075,22 @@ button {
 .es-results {
   width: min(640px, 100%);
 }
+
+/* =========================================
+   VENN DIAGRAMMASI
+========================================= */
+
+.vn-area {
+  border-radius: 45%;
+}
+
+.vn-pill {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 0 0.4cqw;
+  font-size: 0.98cqw;
+  text-overflow: ellipsis;
+}
