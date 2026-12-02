@@ -3676,3 +3676,91 @@ button {
   border-color: #185abd;
   background: #cfe0ff;
 }
+
+/* =========================================
+   2-HUDUD · O‘ZARO TA’LIM (PEER TEACHING)
+========================================= */
+
+#ptPage {
+  z-index: 58;
+}
+
+.pt-start {
+  left: 94.4%;
+  top: 80%;
+  white-space: nowrap;
+  font-size: 1.05cqw;
+}
+
+.pt-score {
+  top: 3%;
+}
+
+.pt-score.active {
+  animation: s1Pulse 1.2s ease-in-out infinite;
+  box-shadow: 0 0 0 0.2cqw #ffd45e, 0 0 1.2cqw #ffd45e;
+}
+
+#ptScore0 {
+  left: 26%;
+}
+
+#ptScore1 {
+  left: 66%;
+}
+
+.pt-hint {
+  max-width: 900px;
+  margin: 0 auto 12px;
+}
+
+.tq-rbtn.pt-glow {
+  border-color: #e3a020;
+  box-shadow: 0 0 0 3px #ffd45e;
+  animation: s1Pulse 1.2s ease-in-out infinite;
+}
+
+.pt-page-wrap {
+  height: 240px;
+}
+
+.pt-doc .pt-h {
+  font-size: 18px;
+}
+
+.pt-doc.fx-bold .pt-h {
+  font-weight: 800;
+}
+
+.pt-doc.fx-big .pt-h {
+  font-size: 26px;
+}
+
+.pt-doc.fx-spacing .pt-p {
+  line-height: 2;
+}
+
+.pt-doc.fx-indent .pt-p {
+  text-indent: 2em;
+}
+
+.pt-doc.fx-center .pt-img,
+.pt-doc.fx-center .pt-num {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.pt-doc.fx-border {
+  outline: 4px double #1f4fb5;
+  outline-offset: -12px;
+}
+
+.pt-doc.fx-bg {
+  background: #eef6ff;
+}
+
+.pt-num {
+  margin-top: 14px;
+  color: #555;
+}
