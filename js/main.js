@@ -166,6 +166,7 @@ function goHome() {
     document.getElementById("missionPage"),
     document.getElementById("tezkorGame"),
     document.getElementById("keysGame"),
+    document.getElementById("tqGame"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1052,6 +1053,16 @@ document.addEventListener("keydown", (event) => {
   }
   if (!lessonVisualPage.classList.contains("hidden")) {
     closeLessonVisualPage();
+    return;
+  }
+  const tqGame = document.getElementById("tqGame");
+  if (tqGame && !tqGame.classList.contains("hidden")) {
+    closeTqGame();
+    return;
+  }
+  const tqPage = document.getElementById("tqPage");
+  if (tqPage && !tqPage.classList.contains("hidden")) {
+    closeTadqiqot();
     return;
   }
   const bingoPage = document.getElementById("bingoPage");

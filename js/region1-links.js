@@ -8,6 +8,7 @@
    4 — Tezkor tahrirchi (tezkor.js)
    5 — Keys-stadi (keys.js)
    6 — Word Bingo (bingo.js)
+   7 — Tadqiqot metodi (tadqiqot.js)
    1-hudud xaritasidan ochilganda «orqaga» tugmalari xaritaga qaytaradi.
 ========================================= */
 
@@ -27,6 +28,7 @@ if (typeof region1StagePages === "object") {
   if (typeof openTezkor === "function") region1StagePages[4] = openFromRegion1(openTezkor);
   if (typeof openKeys === "function") region1StagePages[5] = openFromRegion1(openKeys);
   if (typeof openBingo === "function") region1StagePages[6] = openFromRegion1(openBingo);
+  if (typeof openTadqiqot === "function") region1StagePages[7] = openFromRegion1(openTadqiqot);
 }
 
 /* Boshqa joydan (bosh sahifa, Amaliy qism xaritasi) ochilsa — oddiy qaytish */

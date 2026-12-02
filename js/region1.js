@@ -12,7 +12,7 @@ const region1Stages = [
   { icon: "🧩", title: "Moslashtirish metodi", task: "«Tezkor tahrirchi» o‘yini — 3 daqiqada buyruqni vazifaga moslab bajaring" },
   { icon: "⏱️", title: "Vaqt sinovi", task: "Keys-stadi «Hujjatni tartibga keltiring»" },
   { icon: "🔢", title: "Ketma-ketlik metodi", task: "«Word Bingo» o‘yini — buyruq vazifasiga mos buyruqni toping va bir qatorni to‘ldiring" },
-  { icon: "⚠️", title: "Xatoni top", task: "Hujjatdagi xatolarni aniqlash va tuzatish" },
+  { icon: "⚠️", title: "Xatoni top", task: "Tadqiqot metodi — Word’ning qo‘shimcha imkoniyatlarini mustaqil izlab toping, o‘rganing va taqdim eting" },
   { icon: "👩‍🏫", title: "Ustoz va shogird", task: "Amallarni tushuntirish va bajarish" },
   { icon: "🔐", title: "Yashirin topshiriq", task: "QR-kvest (amaliy topshiriq)" },
   { icon: "🏆", title: "Word ustasi", task: "Yakuniy amaliy missiya: hujjatni to‘liq yaratish va topshirish" },
