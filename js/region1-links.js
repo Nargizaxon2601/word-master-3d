@@ -11,6 +11,7 @@
    7 — Tadqiqot metodi (tadqiqot.js)
    8 — Word estafetasi (estafeta.js)
    9 — Venn diagrammasi (venn.js)
+   10 — Word krossvordi (krossvord.js)
    1-hudud xaritasidan ochilganda «orqaga» tugmalari xaritaga qaytaradi.
 ========================================= */
 
@@ -33,6 +34,7 @@ if (typeof region1StagePages === "object") {
   if (typeof openTadqiqot === "function") region1StagePages[7] = openFromRegion1(openTadqiqot);
   if (typeof openEstafeta === "function") region1StagePages[8] = openFromRegion1(openEstafeta);
   if (typeof openVenn === "function") region1StagePages[9] = openFromRegion1(openVenn);
+  if (typeof openKrossvord === "function") region1StagePages[10] = openFromRegion1(openKrossvord);
 }
 
 /* Boshqa joydan (bosh sahifa, Amaliy qism xaritasi) ochilsa — oddiy qaytish */

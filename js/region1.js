@@ -15,7 +15,7 @@ const region1Stages = [
   { icon: "⚠️", title: "Xatoni top", task: "Tadqiqot metodi — Word’ning qo‘shimcha imkoniyatlarini mustaqil izlab toping, o‘rganing va taqdim eting" },
   { icon: "👩‍🏫", title: "Ustoz va shogird", task: "«Word estafetasi» — 3 ta jamoa Word topshiriqlarini navbat bilan bajarib ball to‘playdi" },
   { icon: "🔐", title: "Yashirin topshiriq", task: "Venn diagrammasi — Microsoft Word va Google Docs imkoniyatlarini taqqoslang" },
-  { icon: "🏆", title: "Word ustasi", task: "Yakuniy amaliy missiya: hujjatni to‘liq yaratish va topshirish" },
+  { icon: "🏆", title: "Word ustasi", task: "Yakuniy «Word krossvordi» — 7 ta atamani toping va 1-hudud kalitini qo‘lga kiriting" },
 ];
 
 /* Bosqich raqami doirasining rasmdagi markazi (1672 × 941) */

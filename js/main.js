@@ -1056,6 +1056,11 @@ document.addEventListener("keydown", (event) => {
     closeLessonVisualPage();
     return;
   }
+  const cwPage = document.getElementById("cwPage");
+  if (cwPage && !cwPage.classList.contains("hidden")) {
+    closeKrossvord();
+    return;
+  }
   const vennPage = document.getElementById("vennPage");
   if (vennPage && !vennPage.classList.contains("hidden")) {
     closeVenn();
