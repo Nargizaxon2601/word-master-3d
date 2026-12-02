@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261202i" />
+    <link rel="stylesheet" href="css/style.css?v=20261202j" />
   </head>
 
   <body>
@@ -820,6 +820,39 @@
         </div>
       </section>
 
+      <!-- 2-HUDUD 14-BOSQICH: BARABAN METODI -->
+      <section id="barPage" class="region-page hidden" aria-label="14-bosqich: Baraban metodi">
+        <div class="region-stage">
+          <img class="region-image" src="assets/images/hudud-2-baraban.webp" alt="Word omad barabani" draggable="false" />
+          <img class="bar-wheel" id="barWheel" src="assets/images/hudud-2-baraban-gildirak.webp" alt="" aria-hidden="true" draggable="false" />
+          <span class="bar-pointer" aria-hidden="true"></span>
+          <div class="tbl-team-score bar-score" id="barScore0"></div>
+          <div class="tbl-team-score bar-score" id="barScore1"></div>
+          <div class="bar-status" id="barStatus" aria-live="polite"></div>
+          <svg class="region-hotspots" viewBox="0 0 1672 941" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="hit" x="40" y="10" width="240" height="115" rx="30" data-bar-action="home" tabindex="0" role="button" aria-label="Bosh sahifa" />
+            <rect class="hit" x="10" y="150" width="340" height="580" rx="60" data-bar-action="zuko" tabindex="0" role="button" aria-label="ZUKO maslahati" />
+            <rect class="hit" x="60" y="740" width="240" height="65" rx="28" data-bar-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="1272" y="80" width="340" height="65" rx="32" data-bar-action="method" tabindex="0" role="button" aria-label="O‘yinli metod haqida" />
+            <rect class="hit" x="1300" y="210" width="360" height="530" rx="36" data-bar-action="rules" tabindex="0" role="button" aria-label="O‘yin sharti" />
+            <rect class="hit" x="1035" y="495" width="265" height="285" rx="30" data-bar-action="points" tabindex="0" role="button" aria-label="Ball tizimi" />
+            <rect class="hit" x="290" y="415" width="310" height="390" rx="30" data-bar-action="list" tabindex="0" role="button" aria-label="Barabandagi topshiriqlar" />
+            <circle class="hit" cx="802" cy="502" r="205" data-bar-action="spin" tabindex="0" role="button" aria-label="Barabanni aylantirish" />
+            <rect class="hit" x="685" y="745" width="250" height="75" rx="36" data-bar-action="spin" tabindex="0" role="button" aria-label="Barabanni aylantirish" />
+            <rect class="hit" x="30" y="830" width="1150" height="100" rx="48" data-bar-action="goal" tabindex="0" role="button" aria-label="Maqsad" />
+            <rect class="hit" x="1235" y="830" width="410" height="95" rx="46" data-bar-action="back" tabindex="0" role="button" aria-label="2-hudud xaritasiga qaytish" />
+          </svg>
+          <button type="button" class="tbl-start bar-start" id="barStart">▶ O‘yinni boshlash</button>
+        </div>
+      </section>
+
+      <!-- BARABAN TOPSHIRIQ OYNASI -->
+      <section id="barGame" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="barTitle">
+        <div class="mission-card bar-card">
+          <div class="mission-body" id="barBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -1197,24 +1230,25 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261202i" defer></script>
-    <script src="js/main.js?v=20261202i" defer></script>
-    <script src="js/region1.js?v=20261202i" defer></script>
-    <script src="js/stage1.js?v=20261202i" defer></script>
-    <script src="js/region2.js?v=20261202i" defer></script>
-    <script src="js/tbl.js?v=20261202i" defer></script>
-    <script src="js/domino.js?v=20261202i" defer></script>
-    <script src="js/arra.js?v=20261202i" defer></script>
-    <script src="js/territories.js?v=20261202i" defer></script>
-    <script src="js/farq.js?v=20261202i" defer></script>
-    <script src="js/klaster.js?v=20261202i" defer></script>
-    <script src="js/tezkor.js?v=20261202i" defer></script>
-    <script src="js/keys.js?v=20261202i" defer></script>
-    <script src="js/bingo.js?v=20261202i" defer></script>
-    <script src="js/tadqiqot.js?v=20261202i" defer></script>
-    <script src="js/estafeta.js?v=20261202i" defer></script>
-    <script src="js/venn.js?v=20261202i" defer></script>
-    <script src="js/krossvord.js?v=20261202i" defer></script>
-    <script src="js/region1-links.js?v=20261202i" defer></script>
+    <script src="js/quiz.js?v=20261202j" defer></script>
+    <script src="js/main.js?v=20261202j" defer></script>
+    <script src="js/region1.js?v=20261202j" defer></script>
+    <script src="js/stage1.js?v=20261202j" defer></script>
+    <script src="js/region2.js?v=20261202j" defer></script>
+    <script src="js/tbl.js?v=20261202j" defer></script>
+    <script src="js/domino.js?v=20261202j" defer></script>
+    <script src="js/arra.js?v=20261202j" defer></script>
+    <script src="js/baraban.js?v=20261202j" defer></script>
+    <script src="js/territories.js?v=20261202j" defer></script>
+    <script src="js/farq.js?v=20261202j" defer></script>
+    <script src="js/klaster.js?v=20261202j" defer></script>
+    <script src="js/tezkor.js?v=20261202j" defer></script>
+    <script src="js/keys.js?v=20261202j" defer></script>
+    <script src="js/bingo.js?v=20261202j" defer></script>
+    <script src="js/tadqiqot.js?v=20261202j" defer></script>
+    <script src="js/estafeta.js?v=20261202j" defer></script>
+    <script src="js/venn.js?v=20261202j" defer></script>
+    <script src="js/krossvord.js?v=20261202j" defer></script>
+    <script src="js/region1-links.js?v=20261202j" defer></script>
   </body>
 </html>

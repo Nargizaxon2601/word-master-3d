@@ -14,7 +14,7 @@ const region2Stages = {
   11: { icon: "👥", kind: "Metod", title: "TBL metodi", task: "Jamoaviy o‘qitish: individual test → jamoaviy muhokama → Word’da hujjat → taqdimot → baholash" },
   12: { icon: "🁢", kind: "O‘yin", title: "Word domino o‘yini", task: "Jamoalar navbat bilan buyruq va vazifa kartochkalarini moslab, domino zanjirini tuzadi" },
   13: { icon: "🧩", kind: "Metod", title: "Arra metodi (Jigsaw)", task: "Har bir o‘quvchi bitta yo‘nalishni o‘rganib, jamoasiga o‘rgatadi; so‘ng jamoa umumiy Word hujjatini yaratadi" },
-  14: { icon: "🎮", kind: "O‘yin" },
+  14: { icon: "🎡", kind: "O‘yin", title: "Baraban metodi", task: "Jamoalar navbat bilan «Word omad barabani»ni aylantiradi va tushgan topshiriqni Word’da bajaradi" },
   15: { icon: "📖", kind: "Metod" },
   16: { icon: "🎮", kind: "O‘yin" },
   17: { icon: "📖", kind: "Metod" },

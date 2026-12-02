@@ -3555,3 +3555,124 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================
+   2-HUDUD · BARABAN METODI (1672 × 941)
+========================================= */
+
+#barPage {
+  z-index: 58;
+}
+
+.bar-wheel {
+  position: absolute;
+  z-index: 1;
+  left: 35.65%;
+  top: 31.46%;
+  width: 24.64%;
+  height: 43.78%;
+  border-radius: 50%;
+  pointer-events: none;
+  transition: transform 4.1s cubic-bezier(0.17, 0.85, 0.2, 1);
+}
+
+.bar-pointer {
+  position: absolute;
+  z-index: 2;
+  left: 47.97%;
+  top: 30.6%;
+  width: 0;
+  height: 0;
+  border-left: 0.9cqw solid transparent;
+  border-right: 0.9cqw solid transparent;
+  border-top: 1.6cqw solid #e0242a;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0.2cqw 0.3cqw #0008);
+  pointer-events: none;
+}
+
+.bar-score {
+  top: 22.4%;
+}
+
+.bar-score.active {
+  animation: s1Pulse 1.2s ease-in-out infinite;
+  box-shadow: 0 0 0 0.2cqw #ffd45e, 0 0 1.2cqw #ffd45e;
+}
+
+#barScore0 {
+  left: 22%;
+}
+
+#barScore1 {
+  left: 72%;
+}
+
+.bar-status {
+  position: absolute;
+  z-index: 3;
+  left: 69.6%;
+  top: 46.2%;
+  padding: 0.3cqw 0.9cqw;
+  border: 0.15cqw solid #ffd979;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2a1a5e, #140b38);
+  color: #fff;
+  font-size: 0.95cqw;
+  font-weight: 800;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.bar-start {
+  left: 48%;
+  top: 82.6%;
+}
+
+.bar-card {
+  height: auto;
+  max-height: 95dvh;
+}
+
+.bar-mw .mw-file-menu {
+  min-width: 170px;
+}
+
+.bar-page-wrap {
+  height: 300px;
+}
+
+.bar-page {
+  font-size: 16px;
+}
+
+.bar-grid-pick {
+  padding: 10px;
+}
+
+.bar-pick-label {
+  margin-bottom: 6px;
+  color: #1d2333;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.bar-pick {
+  display: grid;
+  grid-template-columns: repeat(5, 22px);
+  gap: 3px;
+}
+
+.bar-pick-cell {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #9fb0cc;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.bar-pick-cell.on {
+  border-color: #185abd;
+  background: #cfe0ff;
+}
