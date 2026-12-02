@@ -2538,3 +2538,102 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================
+   WORD BINGO (1280 × 720)
+========================================= */
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.bg-cell {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 1cqw;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.bg-cell:hover,
+.bg-cell:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.25cqw #ffd45e, 0 0 1.2cqw #ffd45e;
+}
+
+.bg-cell.marked {
+  background: rgba(35, 166, 83, 0.38);
+  box-shadow: inset 0 0 0 0.3cqw #2fae63;
+  cursor: default;
+}
+
+.bg-cell.win {
+  background: rgba(255, 196, 40, 0.45);
+  box-shadow: inset 0 0 0 0.35cqw #ffb400, 0 0 1.8cqw #ffd45e;
+  animation: s1Pulse 1s ease-in-out infinite;
+}
+
+.bg-cell.wrong {
+  background: rgba(214, 69, 69, 0.45);
+  animation: s1Shake 0.3s ease 2;
+}
+
+.bg-mark {
+  display: grid;
+  place-items: center;
+  width: 3.2cqw;
+  height: 3.2cqw;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #a6ffbf, #23a653);
+  color: #06301a;
+  font-size: 2cqw;
+  font-weight: 900;
+  box-shadow: 0 0 1cqw #7cff9e;
+  animation: farqRing 0.3s ease;
+}
+
+/* Joriy topshiriq matni (rasmdagi oq oyna ustida) */
+.bg-task {
+  position: absolute;
+  z-index: 2;
+  left: 54.9%;
+  top: 46.2%;
+  width: 17.6%;
+  height: 17.4%;
+  display: grid;
+  place-items: center;
+  padding: 0.4cqw 0.8cqw;
+  border-radius: 1cqw;
+  background: #f7f2ff;
+  color: #1d1a3a;
+  font-size: 1.35cqw;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  pointer-events: none;
+}
+
+.bg-task.idle {
+  color: #6a5c8f;
+  font-size: 1.15cqw;
+}
+
+.bg-time {
+  left: 66.9%;
+  top: 90.4%;
+  width: 6.3%;
+  height: 4.8%;
+  font-size: 1.9cqw;
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-low {
+  color: #ff8a8a;
+}

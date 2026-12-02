@@ -1054,6 +1054,11 @@ document.addEventListener("keydown", (event) => {
     closeLessonVisualPage();
     return;
   }
+  const bingoPage = document.getElementById("bingoPage");
+  if (bingoPage && !bingoPage.classList.contains("hidden")) {
+    closeBingo();
+    return;
+  }
   const keysGame = document.getElementById("keysGame");
   if (keysGame && !keysGame.classList.contains("hidden")) {
     closeKeysGame();

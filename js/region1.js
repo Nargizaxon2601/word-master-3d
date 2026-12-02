@@ -11,7 +11,7 @@ const region1Stages = [
   { icon: "🗂️", title: "Tasniflash metodi", task: "Klaster — Word buyruqlarini vazifasiga qarab guruhlang" },
   { icon: "🧩", title: "Moslashtirish metodi", task: "«Tezkor tahrirchi» o‘yini — 3 daqiqada buyruqni vazifaga moslab bajaring" },
   { icon: "⏱️", title: "Vaqt sinovi", task: "Keys-stadi «Hujjatni tartibga keltiring»" },
-  { icon: "🔢", title: "Ketma-ketlik metodi", task: "Hujjat yaratish — nomlash — saqlash — ochish tartibi" },
+  { icon: "🔢", title: "Ketma-ketlik metodi", task: "«Word Bingo» o‘yini — buyruq vazifasiga mos buyruqni toping va bir qatorni to‘ldiring" },
   { icon: "⚠️", title: "Xatoni top", task: "Hujjatdagi xatolarni aniqlash va tuzatish" },
   { icon: "👩‍🏫", title: "Ustoz va shogird", task: "Amallarni tushuntirish va bajarish" },
   { icon: "🔐", title: "Yashirin topshiriq", task: "QR-kvest (amaliy topshiriq)" },
