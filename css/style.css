@@ -3315,3 +3315,136 @@ button {
 .tbl-star:hover {
   transform: scale(1.15);
 }
+
+/* =========================================
+   2-HUDUD · WORD DOMINO (1672 × 941)
+========================================= */
+
+#domPage {
+  z-index: 58;
+}
+
+.dom-card {
+  position: absolute;
+  border: 0;
+  border-radius: 1.2cqw;
+  background: transparent;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.dom-card:hover:not(.used),
+.dom-card:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.2cqw #ffd45e;
+}
+
+.dom-card.selected {
+  background: rgba(255, 212, 94, 0.25);
+  box-shadow: 0 0 0 0.3cqw var(--dom-color, #ffd45e), 0 0 1.4cqw var(--dom-color, #ffd45e);
+}
+
+.dom-card.used {
+  background: rgba(10, 16, 48, 0.62);
+  cursor: default;
+}
+
+.dom-card.wrong {
+  background: rgba(214, 69, 69, 0.45);
+  animation: s1Shake 0.3s ease 2;
+}
+
+.dom-tile {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 0.15cqw solid #fff;
+  border-radius: 0.8cqw;
+  color: #fff;
+  box-shadow: 0 0.3cqw 0.8cqw #0007;
+  pointer-events: none;
+}
+
+.dom-tile.new {
+  animation: farqRing 0.3s ease;
+}
+
+.dom-tile strong {
+  font-size: 1.4cqw;
+  line-height: 1;
+}
+
+.dom-tile span {
+  font-size: 0.72cqw;
+  font-weight: 800;
+}
+
+.dom-count {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border: 0.12cqw solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 1.05cqw;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.dom-count.active {
+  animation: s1Pulse 1.2s ease-in-out infinite;
+  box-shadow: 0 0 0 0.2cqw #ffd45e, 0 0 1cqw #ffd45e;
+}
+
+/* Boshqaruv paneli: o‘ngdagi domino rasmi o‘rnida */
+.dom-control {
+  position: absolute;
+  z-index: 5;
+  left: 81%;
+  top: 70.2%;
+  width: 17.3%;
+  height: 12%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35cqw;
+  border-radius: 1.4cqw;
+  background: linear-gradient(180deg, #fff6dc, #ffe8a8);
+  box-shadow: inset 0 0 0 0.15cqw #e6a52e;
+}
+
+.dom-turn {
+  color: #3a2a00;
+  font-size: 0.95cqw;
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.dom-time {
+  padding: 0 0.8cqw;
+  border-radius: 999px;
+  background: #1b2a4a;
+  color: #ffd45e;
+  font-size: 1.3cqw;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.dom-time.low {
+  color: #ff8a8a;
+}
+
+.dom-start {
+  padding: 0.3cqw 1cqw;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #8ff0b0, #2fae63);
+  color: #0d2a1a;
+  font-size: 1cqw;
+  font-weight: 900;
+  white-space: nowrap;
+}

@@ -12,7 +12,7 @@ const R2_COUNT = 10;
 
 const region2Stages = {
   11: { icon: "👥", kind: "Metod", title: "TBL metodi", task: "Jamoaviy o‘qitish: individual test → jamoaviy muhokama → Word’da hujjat → taqdimot → baholash" },
-  12: { icon: "🎮", kind: "O‘yin" },
+  12: { icon: "🁢", kind: "O‘yin", title: "Word domino o‘yini", task: "Jamoalar navbat bilan buyruq va vazifa kartochkalarini moslab, domino zanjirini tuzadi" },
   13: { icon: "📖", kind: "Metod" },
   14: { icon: "🎮", kind: "O‘yin" },
   15: { icon: "📖", kind: "Metod" },

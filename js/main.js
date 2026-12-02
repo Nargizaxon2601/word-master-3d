@@ -1132,6 +1132,11 @@ document.addEventListener("keydown", (event) => {
     backToRegion1Map();
     return;
   }
+  const domPage = document.getElementById("domPage");
+  if (domPage && !domPage.classList.contains("hidden")) {
+    closeDomino();
+    return;
+  }
   const tblGame = document.getElementById("tblGame");
   if (tblGame && !tblGame.classList.contains("hidden")) {
     tblGame.classList.add("hidden");
