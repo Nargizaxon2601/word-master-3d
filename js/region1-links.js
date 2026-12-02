@@ -9,6 +9,7 @@
    5 — Keys-stadi (keys.js)
    6 — Word Bingo (bingo.js)
    7 — Tadqiqot metodi (tadqiqot.js)
+   8 — Word estafetasi (estafeta.js)
    1-hudud xaritasidan ochilganda «orqaga» tugmalari xaritaga qaytaradi.
 ========================================= */
 
@@ -29,6 +30,7 @@ if (typeof region1StagePages === "object") {
   if (typeof openKeys === "function") region1StagePages[5] = openFromRegion1(openKeys);
   if (typeof openBingo === "function") region1StagePages[6] = openFromRegion1(openBingo);
   if (typeof openTadqiqot === "function") region1StagePages[7] = openFromRegion1(openTadqiqot);
+  if (typeof openEstafeta === "function") region1StagePages[8] = openFromRegion1(openEstafeta);
 }
 
 /* Boshqa joydan (bosh sahifa, Amaliy qism xaritasi) ochilsa — oddiy qaytish */

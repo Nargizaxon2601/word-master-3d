@@ -2973,3 +2973,105 @@ button {
     flex-wrap: wrap;
   }
 }
+
+/* =========================================
+   WORD ESTAFETASI
+========================================= */
+
+.es-scores {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.es-score {
+  position: absolute;
+  padding: 0.25cqw 0.8cqw;
+  border: 0.12cqw solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 1.25cqw;
+  font-weight: 900;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0.3cqw 0.8cqw #0007;
+}
+
+.es-score.active {
+  animation: s1Pulse 1.2s ease-in-out infinite;
+  box-shadow: 0 0 0 0.25cqw #ffd45e, 0 0 1.4cqw #ffd45e;
+}
+
+.es-time {
+  left: 66.6%;
+  top: 90.4%;
+  width: 6.6%;
+  height: 4.8%;
+  font-size: 1.9cqw;
+  font-variant-numeric: tabular-nums;
+}
+
+.es-team-chip {
+  border-width: 2px;
+}
+
+.es-team-chip.current {
+  background: #ffd97933;
+  color: #fff;
+}
+
+.es-timer {
+  margin-left: auto;
+}
+
+.es-turn {
+  position: relative;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border: 3px solid;
+  border-radius: 16px;
+  background: #fff8e1;
+  color: #2a1a00;
+}
+
+.es-turn.shake {
+  animation: s1Shake 0.3s ease 2;
+}
+
+.es-turn-team {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.es-turn-task {
+  margin: 4px 0;
+  color: #1d2333;
+  font-size: 22px;
+}
+
+.es-turn-text {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.es-progress {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #243d87;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.es-doc .es-pagenum {
+  margin-top: 16px;
+  color: #555;
+  text-align: center;
+}
+
+.es-results {
+  width: min(640px, 100%);
+}
