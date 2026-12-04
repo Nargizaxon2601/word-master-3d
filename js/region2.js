@@ -18,7 +18,7 @@ const region2Stages = {
   15: { icon: "🤝", kind: "Metod", title: "O‘zaro ta’lim (Peer Teaching)", task: "Juftlikda: biri Word’da ko‘rsatadi, ikkinchisi takrorlaydi va tushuntiradi" },
   16: { icon: "⏱️", kind: "O‘yin", title: "Kim chaqqon?", task: "Savol chiqqanda jamoalar tugmani bosadi: birinchi bosgan va to‘g‘ri javob bergan jamoa ball oladi" },
   17: { icon: "📝", kind: "Metod", title: "INSERT metodi", task: "Matnni o‘qib, har bir gapni V, +, −, ? belgilari bilan INSERT jadvaliga joylang" },
-  18: { icon: "🎮", kind: "O‘yin" },
+  18: { icon: "🪃", kind: "O‘yin", title: "Bumerang metodi", task: "Jamoalar savol kartochkalariga javob yozadi, almashadi, bir-birini tekshiradi va javoblarini himoya qiladi" },
   19: { icon: "📖", kind: "Metod" },
   20: { icon: "🎮", kind: "O‘yin" },
 };

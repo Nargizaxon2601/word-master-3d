@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261204b" />
+    <link rel="stylesheet" href="css/style.css?v=20261204c" />
   </head>
 
   <body>
@@ -941,6 +941,38 @@
         </div>
       </section>
 
+      <!-- 2-HUDUD 18-BOSQICH: BUMERANG METODI -->
+      <section id="bmPage" class="region-page farq-page hidden" aria-label="18-bosqich: Bumerang metodi">
+        <div class="farq-stage">
+          <img class="region-image" src="assets/images/hudud-2-bumerang.webp" alt="Bumerang metodi: savol kartochkalari jamoalar o‘rtasida almashadi" draggable="false" />
+          <div class="r1-stage-marks" id="bmMarks" aria-hidden="true"></div>
+          <div class="kc-score bm-score0" id="bmScore0">0 ball</div>
+          <div class="kc-score bm-score1" id="bmScore1">0 ball</div>
+          <svg class="farq-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="hit" x="10" y="10" width="185" height="80" rx="18" data-bm-action="back" tabindex="0" role="button" aria-label="2-hudud xaritasiga qaytish" />
+            <rect class="hit" x="70" y="70" width="275" height="180" rx="40" data-bm-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="990" y="10" width="280" height="215" rx="20" data-bm-action="goal" tabindex="0" role="button" aria-label="O‘yin maqsadi" />
+            <rect class="hit" x="400" y="240" width="480" height="110" rx="20" data-bm-action="essence" tabindex="0" role="button" aria-label="Metodning mohiyati" />
+            <rect class="hit" x="15" y="395" width="345" height="125" rx="20" data-bm-action="team0" tabindex="0" role="button" aria-label="Word ustalari" />
+            <rect class="hit" x="905" y="395" width="360" height="125" rx="20" data-bm-action="team1" tabindex="0" role="button" aria-label="ZUKO yordamchilari" />
+            <rect class="hit" x="15" y="545" width="250" height="160" rx="20" data-bm-phase="1" tabindex="0" role="button" aria-label="1. Kartochkalar tarqatiladi" />
+            <rect class="hit" x="280" y="545" width="245" height="160" rx="20" data-bm-phase="2" tabindex="0" role="button" aria-label="2. Javob tayyorlanadi" />
+            <rect class="hit" x="545" y="545" width="215" height="160" rx="20" data-bm-phase="3" tabindex="0" role="button" aria-label="3. Kartochkalar uzatiladi" />
+            <rect class="hit" x="770" y="545" width="240" height="160" rx="20" data-bm-phase="4" tabindex="0" role="button" aria-label="4. Tekshirish va izoh" />
+            <rect class="hit" x="1022" y="545" width="248" height="160" rx="20" data-bm-phase="5" tabindex="0" role="button" aria-label="5. Qaytarish va himoya" />
+          </svg>
+          <button type="button" class="tbl-start bm-start" id="bmStart">▶ Boshlash</button>
+        </div>
+      </section>
+
+      <section id="bmGame" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="bmTitle">
+        <div class="mission-card">
+          <button type="button" class="quiz-close" id="bmClose" aria-label="Oynani yopish">×</button>
+          <div class="mission-steps" id="bmSteps"></div>
+          <div class="mission-body" id="bmBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -1318,28 +1350,29 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261204b" defer></script>
-    <script src="js/main.js?v=20261204b" defer></script>
-    <script src="js/region1.js?v=20261204b" defer></script>
-    <script src="js/stage1.js?v=20261204b" defer></script>
-    <script src="js/region2.js?v=20261204b" defer></script>
-    <script src="js/tbl.js?v=20261204b" defer></script>
-    <script src="js/domino.js?v=20261204b" defer></script>
-    <script src="js/arra.js?v=20261204b" defer></script>
-    <script src="js/baraban.js?v=20261204b" defer></script>
-    <script src="js/peer.js?v=20261204b" defer></script>
-    <script src="js/kimchaqqon.js?v=20261204b" defer></script>
-    <script src="js/insert.js?v=20261204b" defer></script>
-    <script src="js/territories.js?v=20261204b" defer></script>
-    <script src="js/farq.js?v=20261204b" defer></script>
-    <script src="js/klaster.js?v=20261204b" defer></script>
-    <script src="js/tezkor.js?v=20261204b" defer></script>
-    <script src="js/keys.js?v=20261204b" defer></script>
-    <script src="js/bingo.js?v=20261204b" defer></script>
-    <script src="js/tadqiqot.js?v=20261204b" defer></script>
-    <script src="js/estafeta.js?v=20261204b" defer></script>
-    <script src="js/venn.js?v=20261204b" defer></script>
-    <script src="js/krossvord.js?v=20261204b" defer></script>
-    <script src="js/region1-links.js?v=20261204b" defer></script>
+    <script src="js/quiz.js?v=20261204c" defer></script>
+    <script src="js/main.js?v=20261204c" defer></script>
+    <script src="js/region1.js?v=20261204c" defer></script>
+    <script src="js/stage1.js?v=20261204c" defer></script>
+    <script src="js/region2.js?v=20261204c" defer></script>
+    <script src="js/tbl.js?v=20261204c" defer></script>
+    <script src="js/domino.js?v=20261204c" defer></script>
+    <script src="js/arra.js?v=20261204c" defer></script>
+    <script src="js/baraban.js?v=20261204c" defer></script>
+    <script src="js/peer.js?v=20261204c" defer></script>
+    <script src="js/kimchaqqon.js?v=20261204c" defer></script>
+    <script src="js/insert.js?v=20261204c" defer></script>
+    <script src="js/bumerang.js?v=20261204c" defer></script>
+    <script src="js/territories.js?v=20261204c" defer></script>
+    <script src="js/farq.js?v=20261204c" defer></script>
+    <script src="js/klaster.js?v=20261204c" defer></script>
+    <script src="js/tezkor.js?v=20261204c" defer></script>
+    <script src="js/keys.js?v=20261204c" defer></script>
+    <script src="js/bingo.js?v=20261204c" defer></script>
+    <script src="js/tadqiqot.js?v=20261204c" defer></script>
+    <script src="js/estafeta.js?v=20261204c" defer></script>
+    <script src="js/venn.js?v=20261204c" defer></script>
+    <script src="js/krossvord.js?v=20261204c" defer></script>
+    <script src="js/region1-links.js?v=20261204c" defer></script>
   </body>
 </html>

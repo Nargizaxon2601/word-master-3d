@@ -4073,3 +4073,240 @@ button {
     flex-wrap: wrap;
   }
 }
+
+/* =========================================
+   2-HUDUD · BUMERANG METODI (1280 × 720)
+========================================= */
+
+#bmPage {
+  z-index: 58;
+}
+
+.bm-start {
+  left: 50%;
+  top: 59%;
+}
+
+.bm-score0 {
+  left: 15%;
+  top: 51%;
+}
+
+.bm-score1 {
+  left: 85%;
+  top: 51%;
+}
+
+.bm-decks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.bm-deck {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 3px solid;
+  border-radius: 16px;
+  background: #f5f7ff;
+}
+
+.bm-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 2px solid;
+  border-radius: 12px;
+  background: #fff;
+  color: #152344;
+  font-weight: 700;
+}
+
+.bm-deal {
+  animation: bmDeal 0.45s ease both;
+}
+
+@keyframes bmDeal {
+  from {
+    opacity: 0;
+    transform: translateY(-30px) rotate(-8deg);
+  }
+}
+
+.bm-card-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #fff1c9;
+  color: #8a5a00;
+  font-weight: 900;
+}
+
+.bm-q {
+  margin-bottom: 10px;
+}
+
+.bm-opts {
+  grid-template-columns: 1fr 1fr;
+}
+
+.quiz-option.selected {
+  border-color: #e6a52e;
+  background: #fff1c9;
+}
+
+.bm-pass {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 760px;
+  margin: 30px auto;
+}
+
+.bm-stack {
+  padding: 26px 20px;
+  border-radius: 16px;
+  background: #fff;
+  color: #152344;
+  font-weight: 900;
+}
+
+.bm-fly-right {
+  animation: bmFlyR 1.6s ease-in-out infinite alternate;
+}
+
+.bm-fly-left {
+  animation: bmFlyL 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes bmFlyR {
+  to {
+    transform: translateX(60px);
+  }
+}
+
+@keyframes bmFlyL {
+  to {
+    transform: translateX(-60px);
+  }
+}
+
+.bm-boomerang {
+  font-size: 64px;
+  animation: bmSpin 1.2s linear infinite;
+}
+
+@keyframes bmSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bm-check {
+  max-width: 900px;
+  margin: 0 auto 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f5f7ff;
+  color: #152344;
+}
+
+.bm-check .quiz-question {
+  margin-bottom: 4px;
+  color: #152344;
+  font-size: 17px;
+}
+
+.bm-their {
+  font-weight: 800;
+}
+
+.bm-verdict {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.bm-vbtn {
+  padding: 8px 16px;
+  border: 2px solid #9fb0cc;
+  border-radius: 999px;
+  background: #fff;
+  color: #152344;
+  font-weight: 800;
+}
+
+.bm-vbtn.ok.on {
+  border-color: #2fae63;
+  background: #dff5e1;
+}
+
+.bm-vbtn.bad.on {
+  border-color: #d64545;
+  background: #ffe0e0;
+}
+
+.bm-vbtn.def.on {
+  border-color: #8a3fd1;
+  background: #efe2ff;
+}
+
+.bm-suggest {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.bm-suggest .mission-chip {
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.bm-note {
+  margin-top: 4px;
+  font-weight: 700;
+}
+
+.bm-note.ok {
+  color: #17692f;
+}
+
+.bm-note.bad {
+  color: #a32020;
+}
+
+.bm-res {
+  max-width: 900px;
+  margin: 0 auto 6px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.bm-res.ok {
+  background: #dff5e1;
+  color: #10391d;
+}
+
+.bm-res.bad {
+  background: #ffe0e0;
+  color: #5a1414;
+}
+
+@media (max-width: 860px) {
+  .bm-decks,
+  .bm-opts {
+    grid-template-columns: 1fr;
+  }
+}
