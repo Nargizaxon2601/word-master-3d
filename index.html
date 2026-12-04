@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261204g" />
+    <link rel="stylesheet" href="css/style.css?v=20261204h" />
   </head>
 
   <body>
@@ -1111,6 +1111,37 @@
         </div>
       </section>
 
+      <section id="lbPage" class="region-page farq-page hidden" aria-label="22-bosqich: Labirint o‘yini">
+        <div class="farq-stage">
+          <img class="region-image" src="assets/images/hudud-3-labirint.webp" alt="Labirint o‘yini: yo‘ldagi milliy o‘yinlarni tanib, FINISH’ga yeting" draggable="false" />
+          <svg class="farq-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="hit" x="15" y="10" width="182" height="78" rx="18" data-lb-action="back" tabindex="0" role="button" aria-label="3-hudud xaritasiga qaytish" />
+            <rect class="hit" x="0" y="80" width="350" height="320" rx="40" data-lb-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="985" y="10" width="290" height="170" rx="20" data-lb-action="goal" tabindex="0" role="button" aria-label="O‘yinning maqsadi" />
+            <rect class="hit" x="980" y="182" width="295" height="228" rx="20" data-lb-action="rules" tabindex="0" role="button" aria-label="O‘yin qoidalari" />
+            <rect class="hit" x="830" y="150" width="145" height="150" rx="20" data-lb-action="finish" tabindex="0" role="button" aria-label="FINISH" />
+            <rect class="hit" x="260" y="285" width="750" height="360" rx="30" data-lb-action="maze" tabindex="0" role="button" aria-label="Labirint — o‘yinni boshlash" />
+            <rect class="hit" x="370" y="645" width="535" height="65" rx="20" data-lb-action="note" tabindex="0" role="button" aria-label="Eslatma" />
+            <rect class="hit" x="10" y="555" width="265" height="72" rx="20" data-lb-action="team0" tabindex="0" role="button" aria-label="Word ustalari" />
+            <rect class="hit" x="995" y="555" width="275" height="72" rx="20" data-lb-action="team1" tabindex="0" role="button" aria-label="ZUKO yordamchilari" />
+          </svg>
+          <div class="r1-stage-marks" id="lbMarks" aria-hidden="true"></div>
+          <div class="lb-token lb-token0" id="lbToken0" aria-hidden="true">🔵</div>
+          <div class="lb-token lb-token1" id="lbToken1" aria-hidden="true">🔴</div>
+          <div class="kc-score lb-score0" id="lbScore0">0 ball</div>
+          <div class="kc-score lb-score1" id="lbScore1">0 ball</div>
+          <button type="button" class="tbl-start lb-start" id="lbStart">▶ Boshlash</button>
+        </div>
+      </section>
+
+      <section id="lbGame" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+        <div class="mission-card">
+          <button type="button" class="quiz-close" id="lbClose" aria-label="Oynani yopish">×</button>
+          <div class="mission-steps" id="lbSteps"></div>
+          <div class="mission-body" id="lbBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -1488,33 +1519,34 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261204g" defer></script>
-    <script src="js/main.js?v=20261204g" defer></script>
-    <script src="js/region1.js?v=20261204g" defer></script>
-    <script src="js/stage1.js?v=20261204g" defer></script>
-    <script src="js/region2.js?v=20261204g" defer></script>
-    <script src="js/region3.js?v=20261204g" defer></script>
-    <script src="js/tbl.js?v=20261204g" defer></script>
-    <script src="js/domino.js?v=20261204g" defer></script>
-    <script src="js/arra.js?v=20261204g" defer></script>
-    <script src="js/baraban.js?v=20261204g" defer></script>
-    <script src="js/peer.js?v=20261204g" defer></script>
-    <script src="js/kimchaqqon.js?v=20261204g" defer></script>
-    <script src="js/insert.js?v=20261204g" defer></script>
-    <script src="js/bumerang.js?v=20261204g" defer></script>
-    <script src="js/sinkveyn.js?v=20261204g" defer></script>
-    <script src="js/pantomima.js?v=20261204g" defer></script>
-    <script src="js/fsmu.js?v=20261204g" defer></script>
-    <script src="js/territories.js?v=20261204g" defer></script>
-    <script src="js/farq.js?v=20261204g" defer></script>
-    <script src="js/klaster.js?v=20261204g" defer></script>
-    <script src="js/tezkor.js?v=20261204g" defer></script>
-    <script src="js/keys.js?v=20261204g" defer></script>
-    <script src="js/bingo.js?v=20261204g" defer></script>
-    <script src="js/tadqiqot.js?v=20261204g" defer></script>
-    <script src="js/estafeta.js?v=20261204g" defer></script>
-    <script src="js/venn.js?v=20261204g" defer></script>
-    <script src="js/krossvord.js?v=20261204g" defer></script>
-    <script src="js/region1-links.js?v=20261204g" defer></script>
+    <script src="js/quiz.js?v=20261204h" defer></script>
+    <script src="js/main.js?v=20261204h" defer></script>
+    <script src="js/region1.js?v=20261204h" defer></script>
+    <script src="js/stage1.js?v=20261204h" defer></script>
+    <script src="js/region2.js?v=20261204h" defer></script>
+    <script src="js/region3.js?v=20261204h" defer></script>
+    <script src="js/tbl.js?v=20261204h" defer></script>
+    <script src="js/domino.js?v=20261204h" defer></script>
+    <script src="js/arra.js?v=20261204h" defer></script>
+    <script src="js/baraban.js?v=20261204h" defer></script>
+    <script src="js/peer.js?v=20261204h" defer></script>
+    <script src="js/kimchaqqon.js?v=20261204h" defer></script>
+    <script src="js/insert.js?v=20261204h" defer></script>
+    <script src="js/bumerang.js?v=20261204h" defer></script>
+    <script src="js/sinkveyn.js?v=20261204h" defer></script>
+    <script src="js/pantomima.js?v=20261204h" defer></script>
+    <script src="js/fsmu.js?v=20261204h" defer></script>
+    <script src="js/labirint.js?v=20261204h" defer></script>
+    <script src="js/territories.js?v=20261204h" defer></script>
+    <script src="js/farq.js?v=20261204h" defer></script>
+    <script src="js/klaster.js?v=20261204h" defer></script>
+    <script src="js/tezkor.js?v=20261204h" defer></script>
+    <script src="js/keys.js?v=20261204h" defer></script>
+    <script src="js/bingo.js?v=20261204h" defer></script>
+    <script src="js/tadqiqot.js?v=20261204h" defer></script>
+    <script src="js/estafeta.js?v=20261204h" defer></script>
+    <script src="js/venn.js?v=20261204h" defer></script>
+    <script src="js/krossvord.js?v=20261204h" defer></script>
+    <script src="js/region1-links.js?v=20261204h" defer></script>
   </body>
 </html>

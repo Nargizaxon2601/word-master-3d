@@ -4909,3 +4909,148 @@ button {
   font-size: 1.1rem;
   font-weight: 800;
 }
+
+/* =========================================
+   3-HUDUD · LABIRINT O‘YINI (1280 × 720)
+========================================= */
+
+#lbPage {
+  z-index: 58;
+}
+
+.lb-start {
+  left: 52%;
+  top: 37%;
+}
+
+.lb-score0 {
+  left: 11%;
+  top: 73%;
+}
+
+.lb-score1 {
+  left: 88.5%;
+  top: 73%;
+}
+
+.lb-token {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 2.6cqw;
+  height: 2.6cqw;
+  border: 0.2cqw solid #fff;
+  border-radius: 50%;
+  background: #fffaf0;
+  font-size: 1.7cqw;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0.2cqw 0.6cqw #0007;
+  transition: left 0.9s ease-in-out, top 0.9s ease-in-out;
+  pointer-events: none;
+}
+
+.lb-token.turn {
+  animation: lbBob 1s ease-in-out infinite;
+  box-shadow: 0 0 0 0.3cqw #ffd45e, 0 0.2cqw 0.6cqw #0007;
+}
+
+@keyframes lbBob {
+  50% { transform: translate(-50%, -70%); }
+}
+
+.lb-stop-mark {
+  position: absolute;
+  z-index: 2;
+  padding: 0.1cqw 0.4cqw;
+  border-radius: 999px;
+  background: #fffaf0;
+  font-size: 0.9cqw;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0.4cqw #0006;
+}
+
+.lb-progress {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.lb-prow {
+  display: grid;
+  grid-template-columns: 190px 1fr 50px;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 800;
+}
+
+.lb-track {
+  display: flex;
+  gap: 5px;
+}
+
+.lb-cell {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  height: 28px;
+  border: 2px solid #ffffff33;
+  border-radius: 8px;
+  color: #ffffffaa;
+  font-size: 0.85rem;
+}
+
+.lb-cell.done {
+  color: #fff;
+}
+
+.lb-cell.here {
+  color: #ffd45e;
+  box-shadow: 0 0 0 2px #ffd45e55;
+}
+
+.lb-pscore {
+  color: #ffd45e;
+  text-align: right;
+}
+
+.lb-ask {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.lb-pic {
+  width: 210px;
+  height: 210px;
+  border: 5px solid;
+  border-radius: 50%;
+  background-image: url("../assets/images/hudud-3-labirint.webp");
+  background-size: 2560px 1440px;
+  background-repeat: no-repeat;
+  box-shadow: 0 6px 18px #0008;
+}
+
+.lb-right {
+  display: grid;
+  gap: 10px;
+}
+
+.lb-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 760px) {
+  .lb-ask {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  .lb-prow {
+    grid-template-columns: 1fr;
+  }
+}
