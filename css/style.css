@@ -3884,3 +3884,192 @@ button {
   transform: translateY(8px);
   box-shadow: 0 2px 0 color-mix(in srgb, var(--kc) 60%, #000), 0 6px 14px #0008;
 }
+
+/* =========================================
+   2-HUDUD · INSERT METODI (1280 × 720)
+========================================= */
+
+#insPage {
+  z-index: 58;
+}
+
+.ins-start {
+  left: 60%;
+  top: 90.5%;
+  white-space: nowrap;
+}
+
+.ins-cols {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ins-col {
+  position: absolute;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: 0.35cqw;
+  padding: 0.5cqw;
+}
+
+.ins-chip {
+  display: grid;
+  place-items: center;
+  width: 2.2cqw;
+  height: 2.2cqw;
+  border: 0.12cqw solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.1cqw;
+  font-weight: 900;
+  box-shadow: 0 0.2cqw 0.5cqw #0005;
+  pointer-events: auto;
+}
+
+.ins-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ins-legend-item {
+  padding: 4px 12px;
+  border: 2px solid;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ins-list {
+  display: grid;
+  gap: 8px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.ins-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 2px solid #5f8eea66;
+  border-radius: 14px;
+  background: #f5f7ff;
+  color: #152344;
+}
+
+.ins-row.marked {
+  border-color: #b9c9ea;
+  background: #fff;
+}
+
+.ins-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #243d87;
+  color: #fff;
+  font-weight: 800;
+}
+
+.ins-text {
+  flex: 1;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.ins-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.ins-mark {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--ins);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ins);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.ins-mark.on {
+  background: var(--ins);
+  color: #fff;
+  box-shadow: 0 0 0 3px #ffd45e;
+}
+
+.ins-table {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.ins-tcol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 14px;
+  background: #f5f7ff;
+}
+
+.ins-thead {
+  padding: 8px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 900;
+  text-align: center;
+}
+
+.ins-item {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #fff;
+  color: #152344;
+  font-size: 14px;
+  line-height: 1.45;
+  box-shadow: 0 1px 4px #0002;
+}
+
+.ins-answer {
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #fff1c9;
+  color: #3a2a00;
+  font-size: 13px;
+}
+
+.ins-note {
+  width: 100%;
+  margin-top: 6px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.ins-empty {
+  color: #8a94a8;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .ins-table {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ins-row {
+    flex-wrap: wrap;
+  }
+}

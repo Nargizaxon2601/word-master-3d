@@ -173,6 +173,7 @@ function goHome() {
     document.getElementById("barGame"),
     document.getElementById("ptGame"),
     document.getElementById("kcGame"),
+    document.getElementById("insGame"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1134,6 +1135,16 @@ document.addEventListener("keydown", (event) => {
   const stage1Page = document.getElementById("stage1Page");
   if (stage1Page && !stage1Page.classList.contains("hidden")) {
     backToRegion1Map();
+    return;
+  }
+  const insGame = document.getElementById("insGame");
+  if (insGame && !insGame.classList.contains("hidden")) {
+    insGame.classList.add("hidden");
+    return;
+  }
+  const insPage = document.getElementById("insPage");
+  if (insPage && !insPage.classList.contains("hidden")) {
+    closeInsert();
     return;
   }
   const kcGame = document.getElementById("kcGame");
