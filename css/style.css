@@ -4763,3 +4763,22 @@ button {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* =========================================
+   3-HUDUD XARITASI: MILLIY O‘YINLAR MAYDONI (1672 × 941)
+========================================= */
+
+.r3-status {
+  top: 84.2%;
+  font-size: 1cqw;
+}
+
+.r3-key {
+  position: absolute;
+  left: 75.5%;
+  top: 22%;
+  font-size: 2.6cqw;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 0.6cqw #ffd45e);
+  animation: pmPulse 1.6s infinite;
+}

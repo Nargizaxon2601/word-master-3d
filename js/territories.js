@@ -32,6 +32,7 @@ const tHotspots = document.querySelector(".territories-hotspots");
 function hasRegionKey(n) {
   if (n === 1) return typeof region1State === "object" && region1State.keyCollected;
   if (n === 2) return typeof region2State === "object" && region2State.keyCollected;
+  if (n === 3) return typeof region3State === "object" && region3State.keyCollected;
   return false;
 }
 
@@ -123,6 +124,10 @@ function openTerritoryRegion(n) {
   }
   if (n === 2 && typeof openRegion2 === "function") {
     openRegion2();
+    return;
+  }
+  if (n === 3 && typeof openRegion3 === "function") {
+    openRegion3();
     return;
   }
 

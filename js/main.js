@@ -1232,6 +1232,11 @@ document.addEventListener("keydown", (event) => {
     closeTbl();
     return;
   }
+  const region3Page = document.getElementById("region3Page");
+  if (region3Page && !region3Page.classList.contains("hidden")) {
+    openPage("territories");
+    return;
+  }
   const region2Page = document.getElementById("region2Page");
   if (region2Page && !region2Page.classList.contains("hidden")) {
     openPage("territories");

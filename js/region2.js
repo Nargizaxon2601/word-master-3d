@@ -163,7 +163,10 @@ function handleRegion2Action(a) {
       if (typeof openRegion1 === "function") openRegion1();
       break;
     case "region3":
-      if (region2State.keyCollected) showToast("🛠️ 3-hudud xaritasi keyingi qadamda qo‘shiladi — rasmini yuboring.");
+      if (region2State.keyCollected && typeof openRegion3 === "function") {
+        region2Page.classList.add("hidden");
+        openRegion3();
+      }
       else showToast("🔒 3-hudud 2-hudud kaliti olingach ochiladi. Bajarilgan: " + r2DoneCount() + " / 10.");
       break;
     case "key":
@@ -172,7 +175,7 @@ function handleRegion2Action(a) {
         region2State.keyCollected = true;
         renderRegion2();
         if (typeof renderTerritories === "function") renderTerritories();
-        showToast("🎉 Tabriklaymiz! Jamoa 2-hudud kalitini qo‘lga kiritdi!", 5500);
+        showToast("🎉 Tabriklaymiz! Jamoa 2-hudud kalitini qo‘lga kiritdi! Endi «3-hududga o‘tish» tugmasini bosing.", 5500);
       } else showToast("🔒 Jamoa portali 10 ta bosqich bajarilgach ochiladi. Bajarilgan: " + r2DoneCount() + " / 10.");
       break;
     case "zuko":
