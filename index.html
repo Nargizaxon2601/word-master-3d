@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261204d" />
+    <link rel="stylesheet" href="css/style.css?v=20261204e" />
   </head>
 
   <body>
@@ -1006,6 +1006,45 @@
         </div>
       </section>
 
+      <section id="pmPage" class="region-page farq-page hidden" aria-label="20-bosqich: Pantomima metodi">
+        <div class="farq-stage">
+          <img class="region-image" src="assets/images/hudud-2-pantomima.webp" alt="Pantomima metodi: so‘zni gapirmasdan harakatlar bilan ko‘rsatish" draggable="false" />
+          <svg class="farq-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="hit" x="15" y="10" width="190" height="82" rx="18" data-pm-action="back" tabindex="0" role="button" aria-label="2-hudud xaritasiga qaytish" />
+            <rect class="hit" x="95" y="75" width="245" height="225" rx="40" data-pm-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="975" y="35" width="300" height="210" rx="20" data-pm-action="goal" tabindex="0" role="button" aria-label="O‘yin maqsadi" />
+            <rect class="hit" x="290" y="252" width="315" height="40" rx="16" data-pm-action="rules" tabindex="0" role="button" aria-label="O‘yin tartibi" />
+            <rect class="hit" x="295" y="292" width="305" height="46" rx="12" data-pm-action="rule1" tabindex="0" role="button" aria-label="1-qoida" />
+            <rect class="hit" x="295" y="340" width="305" height="48" rx="12" data-pm-action="rule2" tabindex="0" role="button" aria-label="2-qoida" />
+            <rect class="hit" x="295" y="390" width="305" height="48" rx="12" data-pm-action="rule3" tabindex="0" role="button" aria-label="3-qoida" />
+            <rect class="hit" x="295" y="440" width="305" height="46" rx="12" data-pm-action="rule4" tabindex="0" role="button" aria-label="4-qoida" />
+            <rect class="hit" x="295" y="488" width="305" height="48" rx="12" data-pm-action="rule5" tabindex="0" role="button" aria-label="5-qoida" />
+            <rect class="hit" x="612" y="255" width="370" height="285" rx="20" data-pm-action="scene" tabindex="0" role="button" aria-label="Pantomimani boshlash" />
+            <rect class="hit" x="25" y="425" width="250" height="62" rx="20" data-pm-action="team0" tabindex="0" role="button" aria-label="Word ustalari" />
+            <rect class="hit" x="995" y="425" width="255" height="68" rx="20" data-pm-action="team1" tabindex="0" role="button" aria-label="ZUKO yordamchilari" />
+            <rect class="hit" x="70" y="598" width="180" height="108" rx="18" data-pm-theme="hayvon" tabindex="0" role="button" aria-label="Mavzu: Hayvonlar" />
+            <rect class="hit" x="262" y="598" width="178" height="108" rx="18" data-pm-theme="kasb" tabindex="0" role="button" aria-label="Mavzu: Kasblar" />
+            <rect class="hit" x="450" y="598" width="180" height="108" rx="18" data-pm-theme="sport" tabindex="0" role="button" aria-label="Mavzu: Sport turlari" />
+            <rect class="hit" x="640" y="598" width="185" height="108" rx="18" data-pm-theme="ertak" tabindex="0" role="button" aria-label="Mavzu: Ertak qahramonlari" />
+            <rect class="hit" x="835" y="598" width="180" height="108" rx="18" data-pm-theme="tabiat" tabindex="0" role="button" aria-label="Mavzu: Tabiat hodisalari" />
+            <rect class="hit" x="1025" y="598" width="180" height="108" rx="18" data-pm-theme="buyum" tabindex="0" role="button" aria-label="Mavzu: Kundalik buyumlar" />
+          </svg>
+          <div class="r1-stage-marks" id="pmMarks" aria-hidden="true"></div>
+          <div class="pm-clock" id="pmClock" aria-hidden="true">00:30</div>
+          <div class="kc-score pm-score0" id="pmScore0">0 ball</div>
+          <div class="kc-score pm-score1" id="pmScore1">0 ball</div>
+          <button type="button" class="tbl-start pm-start" id="pmStart">▶ Boshlash</button>
+        </div>
+      </section>
+
+      <section id="pmGame" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+        <div class="mission-card">
+          <button type="button" class="quiz-close" id="pmClose" aria-label="Oynani yopish">×</button>
+          <div class="mission-steps" id="pmSteps"></div>
+          <div class="mission-body" id="pmBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -1383,30 +1422,31 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261204d" defer></script>
-    <script src="js/main.js?v=20261204d" defer></script>
-    <script src="js/region1.js?v=20261204d" defer></script>
-    <script src="js/stage1.js?v=20261204d" defer></script>
-    <script src="js/region2.js?v=20261204d" defer></script>
-    <script src="js/tbl.js?v=20261204d" defer></script>
-    <script src="js/domino.js?v=20261204d" defer></script>
-    <script src="js/arra.js?v=20261204d" defer></script>
-    <script src="js/baraban.js?v=20261204d" defer></script>
-    <script src="js/peer.js?v=20261204d" defer></script>
-    <script src="js/kimchaqqon.js?v=20261204d" defer></script>
-    <script src="js/insert.js?v=20261204d" defer></script>
-    <script src="js/bumerang.js?v=20261204d" defer></script>
-    <script src="js/sinkveyn.js?v=20261204d" defer></script>
-    <script src="js/territories.js?v=20261204d" defer></script>
-    <script src="js/farq.js?v=20261204d" defer></script>
-    <script src="js/klaster.js?v=20261204d" defer></script>
-    <script src="js/tezkor.js?v=20261204d" defer></script>
-    <script src="js/keys.js?v=20261204d" defer></script>
-    <script src="js/bingo.js?v=20261204d" defer></script>
-    <script src="js/tadqiqot.js?v=20261204d" defer></script>
-    <script src="js/estafeta.js?v=20261204d" defer></script>
-    <script src="js/venn.js?v=20261204d" defer></script>
-    <script src="js/krossvord.js?v=20261204d" defer></script>
-    <script src="js/region1-links.js?v=20261204d" defer></script>
+    <script src="js/quiz.js?v=20261204e" defer></script>
+    <script src="js/main.js?v=20261204e" defer></script>
+    <script src="js/region1.js?v=20261204e" defer></script>
+    <script src="js/stage1.js?v=20261204e" defer></script>
+    <script src="js/region2.js?v=20261204e" defer></script>
+    <script src="js/tbl.js?v=20261204e" defer></script>
+    <script src="js/domino.js?v=20261204e" defer></script>
+    <script src="js/arra.js?v=20261204e" defer></script>
+    <script src="js/baraban.js?v=20261204e" defer></script>
+    <script src="js/peer.js?v=20261204e" defer></script>
+    <script src="js/kimchaqqon.js?v=20261204e" defer></script>
+    <script src="js/insert.js?v=20261204e" defer></script>
+    <script src="js/bumerang.js?v=20261204e" defer></script>
+    <script src="js/sinkveyn.js?v=20261204e" defer></script>
+    <script src="js/pantomima.js?v=20261204e" defer></script>
+    <script src="js/territories.js?v=20261204e" defer></script>
+    <script src="js/farq.js?v=20261204e" defer></script>
+    <script src="js/klaster.js?v=20261204e" defer></script>
+    <script src="js/tezkor.js?v=20261204e" defer></script>
+    <script src="js/keys.js?v=20261204e" defer></script>
+    <script src="js/bingo.js?v=20261204e" defer></script>
+    <script src="js/tadqiqot.js?v=20261204e" defer></script>
+    <script src="js/estafeta.js?v=20261204e" defer></script>
+    <script src="js/venn.js?v=20261204e" defer></script>
+    <script src="js/krossvord.js?v=20261204e" defer></script>
+    <script src="js/region1-links.js?v=20261204e" defer></script>
   </body>
 </html>

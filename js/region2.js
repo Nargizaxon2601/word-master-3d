@@ -20,7 +20,7 @@ const region2Stages = {
   17: { icon: "📝", kind: "Metod", title: "INSERT metodi", task: "Matnni o‘qib, har bir gapni V, +, −, ? belgilari bilan INSERT jadvaliga joylang" },
   18: { icon: "🪃", kind: "O‘yin", title: "Bumerang metodi", task: "Jamoalar savol kartochkalariga javob yozadi, almashadi, bir-birini tekshiradi va javoblarini himoya qiladi" },
   19: { icon: "📖", kind: "Metod", title: "Sinkveyn metodi", task: "Jamoalar «Microsoft Word» mavzusida 5 qatorli sinkveyn tuzadi, taqdim etadi va bir-birini baholaydi" },
-  20: { icon: "🎮", kind: "O‘yin" },
+  20: { icon: "🎭", kind: "O‘yin", title: "Pantomima metodi", task: "Jamoa vakili kartochkadagi so‘zni gapirmasdan harakatlar bilan ko‘rsatadi, jamoa 30 soniyada topadi" },
 };
 
 /* Bayroqdagi raqam yonidagi belgi joyi (1670 × 942) */

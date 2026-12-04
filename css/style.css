@@ -4537,3 +4537,229 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================
+   2-HUDUD · PANTOMIMA METODI (1280 × 720)
+========================================= */
+
+#pmPage {
+  z-index: 58;
+}
+
+.pm-start {
+  left: 54.5%;
+  top: 41.5%;
+}
+
+.pm-score0 {
+  left: 12%;
+  top: 54.5%;
+}
+
+.pm-score1 {
+  left: 88.5%;
+  top: 54%;
+}
+
+.pm-clock {
+  position: absolute;
+  z-index: 2;
+  left: 62.5%;
+  top: 65.3%;
+  width: 8.4%;
+  height: 7.4%;
+  display: grid;
+  place-items: center;
+  border-radius: 0.6cqw;
+  background: #120a2e;
+  color: #fff;
+  font-size: 2.6cqw;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.pm-clock.hot {
+  color: #ff5d6c;
+  animation: pmPulse 0.8s infinite;
+}
+
+@keyframes pmPulse {
+  50% { transform: scale(1.08); }
+}
+
+.pm-themes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.pm-theme {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 16px 10px;
+  border: 3px solid #fff6;
+  border-radius: 18px;
+  color: #1c2450;
+  font: inherit;
+  font-weight: 900;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.pm-theme:hover:not(:disabled) {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.pm-theme-icon {
+  font-size: 2.2rem;
+}
+
+.pm-hayvon { background: #ffe27a; }
+.pm-kasb { background: #ffc4d8; }
+.pm-sport { background: #9fe8b2; }
+.pm-ertak { background: #d9c4ff; }
+.pm-tabiat { background: #a9d8ff; }
+.pm-buyum { background: #ffc3b8; }
+
+.pm-theme.used {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pm-theme-used {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.pm-card {
+  position: relative;
+  width: min(340px, 90%);
+  height: 190px;
+  margin: 10px auto;
+  perspective: 900px;
+}
+
+.pm-card-back,
+.pm-card-front {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 6px;
+  border: 4px solid #ffd979;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  transition: transform 0.5s;
+}
+
+.pm-card-back {
+  background: linear-gradient(135deg, #5b2ab8, #2a1470);
+  color: #ffd45e;
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.pm-card-front {
+  background: #fffaf0;
+  color: #1c2450;
+  transform: rotateY(180deg);
+}
+
+.pm-card-front small {
+  color: #7b4bd6;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pm-card-front strong {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.pm-card.open .pm-card-back {
+  transform: rotateY(180deg);
+}
+
+.pm-card.open .pm-card-front {
+  transform: rotateY(360deg);
+}
+
+.pm-clock-wrap {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0 14px;
+}
+
+.pm-hourglass {
+  font-size: 2.2rem;
+  animation: pmSpin 2s linear infinite;
+}
+
+@keyframes pmSpin {
+  to { transform: rotate(360deg); }
+}
+
+.pm-timer {
+  padding: 4px 14px;
+  border-radius: 12px;
+  background: #120a2e;
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.pm-timer.hot {
+  color: #ff5d6c;
+}
+
+.pm-bar-track {
+  height: 14px;
+  border-radius: 999px;
+  background: #ffffff22;
+  overflow: hidden;
+}
+
+.pm-bar {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 1s linear;
+}
+
+.pm-guess {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.pm-wrongs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 10px;
+  color: #ffb3b3;
+  font-weight: 700;
+}
+
+.pm-wrong {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffe0e0;
+  color: #a11;
+  text-decoration: line-through;
+}
+
+@media (max-width: 760px) {
+  .pm-themes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
