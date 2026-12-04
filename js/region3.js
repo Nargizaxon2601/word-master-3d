@@ -13,7 +13,7 @@ const R3_COUNT = 10;
 
 /* Xaritadagi milliy o‘yin buyumlari (rasm bo‘yicha) */
 const region3Stages = {
-  21: { icon: "🏁", kind: "Milliy o‘yin" },
+  21: { icon: "💡", kind: "Metod", title: "FSMU metodi", task: "«Milliy o‘yinlar yoshlar tarbiyasida muhim ahamiyatga ega» fikriga munosabatni Fikr–Sabab–Misol–Umumlashtirish tartibida asoslang va himoya qiling" },
   22: { icon: "🪨", kind: "Milliy o‘yin" },
   23: { icon: "🥢", kind: "Milliy o‘yin" },
   24: { icon: "🪢", kind: "Milliy o‘yin" },

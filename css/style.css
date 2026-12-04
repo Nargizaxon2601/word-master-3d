@@ -4782,3 +4782,130 @@ button {
   filter: drop-shadow(0 0 0.6cqw #ffd45e);
   animation: pmPulse 1.6s infinite;
 }
+
+/* =========================================
+   3-HUDUD · FSMU METODI (1280 × 720)
+========================================= */
+
+#fsPage {
+  z-index: 58;
+}
+
+.fs-start {
+  left: 50%;
+  top: 56.4%;
+}
+
+.fs-score0 {
+  left: 11%;
+  top: 66%;
+}
+
+.fs-score1 {
+  left: 88%;
+  top: 66.5%;
+}
+
+.fs-part-mark {
+  position: absolute;
+  z-index: 2;
+  padding: 0.1cqw 0.5cqw;
+  border-radius: 999px;
+  background: #fffaf0;
+  font-size: 0.9cqw;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0.4cqw #0005;
+}
+
+.fs-thesis {
+  margin: 6px auto 16px;
+  max-width: 720px;
+  padding: 14px 18px;
+  border: 3px solid #ffd979;
+  border-radius: 16px;
+  background: #fffaf0;
+  color: #3b1a7a;
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 800;
+  text-align: center;
+}
+
+.fs-stances {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.fs-stance-col {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.fs-stance-col h3 {
+  margin: 0 0 4px;
+}
+
+.fs-part-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.fs-letter {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+
+.fs-text {
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.fs-line {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #f3f5fb;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.fs-q {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border: 2px solid #c9d4ff;
+  border-radius: 12px;
+  background: #f5f7ff;
+  color: #1c2450;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fs-q:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.fs-asked {
+  margin: 0 0 10px;
+  color: #ffd45e;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
