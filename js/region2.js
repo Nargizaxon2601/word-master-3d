@@ -16,7 +16,7 @@ const region2Stages = {
   13: { icon: "🧩", kind: "Metod", title: "Arra metodi (Jigsaw)", task: "Har bir o‘quvchi bitta yo‘nalishni o‘rganib, jamoasiga o‘rgatadi; so‘ng jamoa umumiy Word hujjatini yaratadi" },
   14: { icon: "🎡", kind: "O‘yin", title: "Baraban metodi", task: "Jamoalar navbat bilan «Word omad barabani»ni aylantiradi va tushgan topshiriqni Word’da bajaradi" },
   15: { icon: "🤝", kind: "Metod", title: "O‘zaro ta’lim (Peer Teaching)", task: "Juftlikda: biri Word’da ko‘rsatadi, ikkinchisi takrorlaydi va tushuntiradi" },
-  16: { icon: "🎮", kind: "O‘yin" },
+  16: { icon: "⏱️", kind: "O‘yin", title: "Kim chaqqon?", task: "Savol chiqqanda jamoalar tugmani bosadi: birinchi bosgan va to‘g‘ri javob bergan jamoa ball oladi" },
   17: { icon: "📖", kind: "Metod" },
   18: { icon: "🎮", kind: "O‘yin" },
   19: { icon: "📖", kind: "Metod" },

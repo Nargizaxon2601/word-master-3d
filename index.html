@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071329" />
     <title>WORD MASTER 3D — Education Universe</title>
-    <link rel="stylesheet" href="css/style.css?v=20261202k" />
+    <link rel="stylesheet" href="css/style.css?v=20261204a" />
   </head>
 
   <body>
@@ -889,6 +889,33 @@
         </div>
       </section>
 
+      <!-- 2-HUDUD 16-BOSQICH: KIM CHAQQON? -->
+      <section id="kcPage" class="region-page farq-page hidden" aria-label="16-bosqich: Kim chaqqon?">
+        <div class="farq-stage">
+          <img class="region-image" src="assets/images/hudud-2-kim-chaqqon.webp" alt="Kim chaqqon? — ikki jamoa bellashuvi" draggable="false" />
+          <div class="kc-score kc-score0" id="kcScore0">0</div>
+          <div class="kc-score kc-score1" id="kcScore1">0</div>
+          <svg class="farq-svg" viewBox="0 0 1280 720" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="hit" x="20" y="15" width="185" height="80" rx="18" data-kc-action="back" tabindex="0" role="button" aria-label="2-hudud xaritasiga qaytish" />
+            <rect class="hit" x="10" y="120" width="320" height="360" rx="50" data-kc-action="zuko" tabindex="0" role="button" aria-label="ZUKO" />
+            <rect class="hit" x="975" y="15" width="285" height="310" rx="24" data-kc-action="rules" tabindex="0" role="button" aria-label="O‘yin qoidalari" />
+            <rect class="hit" x="505" y="295" width="270" height="55" rx="26" data-kc-action="method" tabindex="0" role="button" aria-label="O‘yin metodi" />
+            <rect class="hit" x="150" y="480" width="350" height="160" rx="24" data-kc-action="team0" tabindex="0" role="button" aria-label="Word ustalari" />
+            <rect class="hit" x="780" y="480" width="365" height="160" rx="24" data-kc-action="team1" tabindex="0" role="button" aria-label="ZUKO yordamchilari" />
+            <rect class="hit" x="425" y="590" width="435" height="115" rx="30" data-kc-action="task" tabindex="0" role="button" aria-label="Topshiriq" />
+            <circle class="hit" cx="650" cy="450" r="95" data-kc-action="start" tabindex="0" role="button" aria-label="O‘yinni boshlash" />
+          </svg>
+          <button type="button" class="tbl-start kc-start" id="kcStart">▶ Boshlash</button>
+        </div>
+      </section>
+
+      <section id="kcGame" class="mission-page hidden" role="dialog" aria-modal="true" aria-labelledby="kcTitle">
+        <div class="mission-card kc-card">
+          <button type="button" class="quiz-close" id="kcClose" aria-label="O‘yinni yopish">×</button>
+          <div class="mission-body" id="kcBody"></div>
+        </div>
+      </section>
+
       <!-- NAZARIY SAYOHAT -->
       <section
         id="theoryPage"
@@ -1266,26 +1293,27 @@
       <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
     </main>
 
-    <script src="js/quiz.js?v=20261202k" defer></script>
-    <script src="js/main.js?v=20261202k" defer></script>
-    <script src="js/region1.js?v=20261202k" defer></script>
-    <script src="js/stage1.js?v=20261202k" defer></script>
-    <script src="js/region2.js?v=20261202k" defer></script>
-    <script src="js/tbl.js?v=20261202k" defer></script>
-    <script src="js/domino.js?v=20261202k" defer></script>
-    <script src="js/arra.js?v=20261202k" defer></script>
-    <script src="js/baraban.js?v=20261202k" defer></script>
-    <script src="js/peer.js?v=20261202k" defer></script>
-    <script src="js/territories.js?v=20261202k" defer></script>
-    <script src="js/farq.js?v=20261202k" defer></script>
-    <script src="js/klaster.js?v=20261202k" defer></script>
-    <script src="js/tezkor.js?v=20261202k" defer></script>
-    <script src="js/keys.js?v=20261202k" defer></script>
-    <script src="js/bingo.js?v=20261202k" defer></script>
-    <script src="js/tadqiqot.js?v=20261202k" defer></script>
-    <script src="js/estafeta.js?v=20261202k" defer></script>
-    <script src="js/venn.js?v=20261202k" defer></script>
-    <script src="js/krossvord.js?v=20261202k" defer></script>
-    <script src="js/region1-links.js?v=20261202k" defer></script>
+    <script src="js/quiz.js?v=20261204a" defer></script>
+    <script src="js/main.js?v=20261204a" defer></script>
+    <script src="js/region1.js?v=20261204a" defer></script>
+    <script src="js/stage1.js?v=20261204a" defer></script>
+    <script src="js/region2.js?v=20261204a" defer></script>
+    <script src="js/tbl.js?v=20261204a" defer></script>
+    <script src="js/domino.js?v=20261204a" defer></script>
+    <script src="js/arra.js?v=20261204a" defer></script>
+    <script src="js/baraban.js?v=20261204a" defer></script>
+    <script src="js/peer.js?v=20261204a" defer></script>
+    <script src="js/kimchaqqon.js?v=20261204a" defer></script>
+    <script src="js/territories.js?v=20261204a" defer></script>
+    <script src="js/farq.js?v=20261204a" defer></script>
+    <script src="js/klaster.js?v=20261204a" defer></script>
+    <script src="js/tezkor.js?v=20261204a" defer></script>
+    <script src="js/keys.js?v=20261204a" defer></script>
+    <script src="js/bingo.js?v=20261204a" defer></script>
+    <script src="js/tadqiqot.js?v=20261204a" defer></script>
+    <script src="js/estafeta.js?v=20261204a" defer></script>
+    <script src="js/venn.js?v=20261204a" defer></script>
+    <script src="js/krossvord.js?v=20261204a" defer></script>
+    <script src="js/region1-links.js?v=20261204a" defer></script>
   </body>
 </html>
