@@ -15,7 +15,7 @@ const R3_COUNT = 10;
 const region3Stages = {
   21: { icon: "💡", kind: "Metod", title: "FSMU metodi", task: "«Milliy o‘yinlar yoshlar tarbiyasida muhim ahamiyatga ega» fikriga munosabatni Fikr–Sabab–Misol–Umumlashtirish tartibida asoslang va himoya qiling" },
   22: { icon: "🧭", kind: "Milliy o‘yin", title: "Labirint o‘yini", task: "Jamoalar navbatma-navbat labirint bo‘ylab yuradi, yo‘ldagi milliy o‘yinlarni tanib nomini aytadi va FINISH’ga birinchi bo‘lib yetishga harakat qiladi" },
-  23: { icon: "🥢", kind: "Milliy o‘yin" },
+  23: { icon: "📘", kind: "Metod", title: "BBB metodi", task: "Bilaman — Bilishni xohlayman — Bilib oldim jadvalini to‘ldiring va Word’da 5 ta amaliy topshiriqni bajaring" },
   24: { icon: "🪢", kind: "Milliy o‘yin" },
   25: { icon: "🪨", kind: "Milliy o‘yin" },
   26: { icon: "🪢", kind: "Milliy o‘yin" },

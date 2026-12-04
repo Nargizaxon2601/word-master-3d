@@ -179,6 +179,7 @@ function goHome() {
     document.getElementById("pmGame"),
     document.getElementById("fsGame"),
     document.getElementById("lbGame"),
+    document.getElementById("bbGame"),
     document.getElementById("lessonVisualPage"),
     document.getElementById("theoryLessonOverlay"),
   ].forEach((el) => el && el.classList.add("hidden"));
@@ -1140,6 +1141,18 @@ document.addEventListener("keydown", (event) => {
   const stage1Page = document.getElementById("stage1Page");
   if (stage1Page && !stage1Page.classList.contains("hidden")) {
     backToRegion1Map();
+    return;
+  }
+  const bbGame = document.getElementById("bbGame");
+  if (bbGame && !bbGame.classList.contains("hidden")) {
+    if (typeof bbSyncText === "function" && bb.phase === 3) bbSyncText();
+    bbGame.classList.add("hidden");
+    if (typeof bbRenderPage === "function") bbRenderPage();
+    return;
+  }
+  const bbPage = document.getElementById("bbPage");
+  if (bbPage && !bbPage.classList.contains("hidden")) {
+    closeBbb();
     return;
   }
   const lbGame = document.getElementById("lbGame");
